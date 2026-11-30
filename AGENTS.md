@@ -15,7 +15,7 @@ Reprises du cahier des charges (section « Consignes à donner à Claude Code »
 
 ## Règles techniques établies (ne pas défaire)
 
-- **Aucune rémunération aux vues ni aux visites** : seules les actions qualifiées (`contact_actions` validées) pourront être payées.
+- **Aucune rémunération aux vues ni aux simples visites** : seules les actions qualifiées pourront être payées. Depuis le 30/11/2026, le **clic validé** sur le lien d'un diffuseur compte comme une action qualifiée (règles de validation : `docs/CAHIER_DES_CHARGES_V3_AFFILIATION.md`, section 5 : un clic payé par appareil, par campagne et par 24 h, robots, clics hors zone et appareil du diffuseur rejetés, plafond journalier). Une visite qui ne respecte pas ces règles n'est jamais payée.
 - **Migrations sans aucun `drop`** (ni table, ni colonne, ni règle) : Supabase demande alors une confirmation manuelle. Modifier en place (`alter policy`, `create or replace function`, nouvelles colonnes). Numéroter à la suite (`0007_…`).
 - **Chaque migration a ses tests SQL** dans `supabase/tests/NN_*.sql`, joués par `supabase/tests/lancer.sh` sur un Postgres local (avec `00_simulation_supabase.sql`). Tester chaque droit avec le rôle réel de l'utilisateur.
 - **Une migration appliquée sur Supabase doit être identique au fichier du dépôt.**
