@@ -37,3 +37,8 @@ Les statuts autorisés sont : confirmé, à vérifier, en cours, bloqué, brouil
 ## 2026-11-30 — Maquette interactive (standard SIKIDA)
 - Fait : `design/maquettes/studio/index.html` + `studio.config.json`, testé (34 OK / 0 échec), artefact https://claude.ai/artifact/1LGYdK77nfRxJ6rAGrPwNA.
 - À faire : valider les textes bambara ; brancher les formulaires au backend réel puis passer leurs badges en « Connecté » avec preuve ; enregistrer une voix bambara.
+
+
+## 2026-11-30 — Maquette interactive (standard SIKIDA)
+- Fait : `design/maquettes/studio/index.html` + `studio.config.json`, testé (34 OK / 0 échec), artefact https://claude.ai/artifact/1LGYdK77nfRxJ6rAGrPwNA.
+- À faire : valider les textes bambara ; brancher les formulaires au backend réel puis passer leurs badges en « Connecté » avec preuve ; enregistrer une voix bambara.
