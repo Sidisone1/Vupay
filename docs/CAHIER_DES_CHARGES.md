@@ -1,3 +1,5 @@
+> **Mise à jour du 30/11/2026** : la rémunération (clic payé au tarif Vupay, commission sur les ventes fixée par l'annonceur, aucun paiement à la vue), l'affiliation et les produits numériques sont désormais décrits dans `docs/CAHIER_DES_CHARGES_V3_AFFILIATION.md`, qui prime sur ce document en cas de différence.
+
 > Copie du document « Cahier des charges — Vupay » (Claude Docs, 17/11/2026). La version de référence reste le document en ligne :
 > https://claude.ai/code/artifact/88ea2633-767a-4d80-9876-02c6f3c32a76
 
