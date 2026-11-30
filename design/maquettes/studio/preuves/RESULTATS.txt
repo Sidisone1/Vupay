@@ -1,4 +1,4 @@
-Projet vupay — 2026-11-30T03:30:37.007Z
+Projet vupay — 2026-11-30T13:41:09.624Z
 OK     site/tel : largeur 390px, 5 composants, navigation adaptée, pas de défilement horizontal
 OK     site/tab : largeur 820px, 5 composants, navigation adaptée, pas de défilement horizontal
 OK     site/ord : largeur 1280px, 5 composants, navigation adaptée, pas de défilement horizontal
@@ -32,4 +32,6 @@ OK     commande vocale/écrite « suivant »
 OK     plein écran
 OK     sauvegarde locale relue après rechargement
 OK     export PDF de toutes les pages (1711 Ko)
+OK     écrans numérotés dans l'ordre (17 écrans, suivant 1 → 2)
+OK     lien direct vers un écran (#admin-app-ad-retraits)
 OK     aucune erreur JavaScript
