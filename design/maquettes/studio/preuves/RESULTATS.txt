@@ -1,0 +1,35 @@
+Projet vupay — 2026-11-30T03:16:20.382Z
+OK     site/tel : largeur 390px, 5 composants, navigation adaptée, pas de défilement horizontal
+OK     site/tab : largeur 820px, 5 composants, navigation adaptée, pas de défilement horizontal
+OK     site/ord : largeur 1280px, 5 composants, navigation adaptée, pas de défilement horizontal
+OK     app/tel : largeur 390px, 4 composants, navigation adaptée, pas de défilement horizontal
+OK     app/tab : largeur 820px, 4 composants, navigation adaptée, pas de défilement horizontal
+OK     app/ord : largeur 1280px, 4 composants, navigation adaptée, pas de défilement horizontal
+OK     navigation entre pages (Accueil → Campagnes)
+OK     langue bm : « Kampaɲiw »
+OK     langue en : « Campaigns »
+OK     langue fr : « Campagnes »
+OK     autre langue (soninké) avec repli signalé
+OK     thème nuit
+OK     interface client : « Campagnes »
+OK     interface pro : « Tableau de bord »
+OK     interface admin : « Vue d'ensemble »
+OK     panneau éditeur visible
+OK     édition directe du texte
+OK     annuler
+OK     rétablir
+OK     dupliquer un composant
+OK     supprimer un composant
+OK     ajouter un composant
+OK     glisser-déposer des composants
+OK     couleur de charte modifiée
+OK     ajouter une page
+OK     sélecteur d'icônes Bogolan
+OK     validation du formulaire (champs obligatoires)
+OK     envoi simulé du formulaire
+OK     mode simplifié
+OK     commande vocale/écrite « suivant »
+OK     plein écran
+OK     sauvegarde locale relue après rechargement
+OK     export PDF de toutes les pages (1711 Ko)
+OK     aucune erreur JavaScript

@@ -1,0 +1,979 @@
+{
+ "id": "vupay",
+ "name": "Vupay",
+ "version": "studio-1",
+ "tagline": "Partagez, ils agissent, vous gagnez.||Share, they act, you earn.||A tila, u bɛ baara kɛ, i bɛ sɔrɔ.",
+ "logo": {
+  "a": "vu",
+  "b": "pay"
+ },
+ "brandIcon": "accueil",
+ "brand": {
+  "pri": "#006B3A",
+  "acc": "#F08300",
+  "ink": "#092E1B",
+  "bg": "#FFF7E6",
+  "surf": "#FFFFFF",
+  "line": "#E7DFC9",
+  "mut": "#55705F",
+  "bog": "#884A1F",
+  "night": {
+   "pri": "#3FBF7A",
+   "bg": "#0D1510",
+   "surf": "#16211A"
+  }
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Inter"
+ },
+ "style": {
+  "radius": 14,
+  "density": 1,
+  "scale": 1
+ },
+ "footer": [
+  {
+   "title": "Vupay",
+   "links": [
+    "Diffuseurs||Sharers||Tilabaga",
+    "Annonceurs||Advertisers||Kɛnɛyalabaga",
+    "Questions||FAQ"
+   ]
+  },
+  {
+   "title": "Aide||Help||Dɛmɛ",
+   "links": [
+    "Centre d'aide||Help centre",
+    "Contact : +223 70 00 00 00"
+   ]
+  },
+  {
+   "title": "Légal||Legal",
+   "links": [
+    "Conditions||Terms",
+    "Confidentialité||Privacy"
+   ]
+  }
+ ],
+ "interfaces": {
+  "client": {
+   "label": "Diffuseur||Sharer||Tilabaga",
+   "user": "Fatou Diarra",
+   "navCta": [
+    {
+     "label": "Se connecter||Log in||Don",
+     "to": "connexion",
+     "style": "cl"
+    },
+    {
+     "label": "Créer un compte||Sign up||Jatɔ dayɛlɛ",
+     "to": "inscription"
+    }
+   ],
+   "site": [
+    {
+     "id": "accueil",
+     "title": "Accueil||Home||So",
+     "icon": "accueil",
+     "help": "Vupay vous paie quand les gens agissent sur les produits que vous partagez.||Vupay pays you when people act on products you share.||Vupay bɛ i sara ni mɔgɔw ye baara kɛ i ka fɛn tilalenw kan.",
+     "blocks": [
+      {
+       "type": "hero",
+       "eyebrow": "Clics qualifiés · Mobile Money||Qualified clicks · Mobile Money",
+       "title": "Partagez. Ils agissent. Vous gagnez.||Share. They act. You earn.||A tila. U bɛ baara kɛ. I bɛ sɔrɔ.",
+       "text": "Vupay relie les annonceurs aux diffuseurs. Seuls les clics qualifiés sont comptés : appel, message WhatsApp, catalogue ou achat. Jamais les simples vues.||Vupay connects advertisers with sharers. Only qualified clicks count: call, WhatsApp message, catalogue or purchase. Never plain views.",
+       "buttons": [
+        {
+         "label": "Je diffuse||I share||N bɛ tila",
+         "to": "inscription"
+        },
+        {
+         "label": "J'annonce un produit||I advertise||N bɛ fɛn jira",
+         "to": "annonceurs",
+         "style": "cl"
+        }
+       ],
+       "icon": "campagnes"
+      },
+      {
+       "type": "stats",
+       "items": [
+        {
+         "icon": "vues",
+         "value": "0 F",
+         "label": "pour une simple vue||for a plain view"
+        },
+        {
+         "icon": "accepter",
+         "value": "4",
+         "label": "actions comptées||counted actions"
+        },
+        {
+         "icon": "mobile-money",
+         "value": "24 h",
+         "label": "retrait visé||target payout"
+        },
+        {
+         "icon": "fraude",
+         "value": "100 %",
+         "label": "clics contrôlés||clicks checked"
+        }
+       ]
+      },
+      {
+       "type": "steps",
+       "title": "Du lien partagé au retrait||From shared link to payout||Ka bɔ siri la ka se wari ma",
+       "items": [
+        {
+         "title": "Choisissez une campagne||Pick a campaign",
+         "text": "Des produits d'annonceurs vérifiés."
+        },
+        {
+         "title": "Partagez votre lien||Share your link",
+         "text": "Un lien unique par campagne et par canal."
+        },
+        {
+         "title": "Les visiteurs agissent||Visitors act",
+         "text": "Appel, message, catalogue ou achat."
+        },
+        {
+         "title": "Retirez en Mobile Money||Withdraw",
+         "text": "Après vérification de votre identité."
+        }
+       ]
+      },
+      {
+       "type": "features",
+       "title": "Pourquoi Vupay||Why Vupay",
+       "items": [
+        {
+         "icon": "accepter",
+         "title": "Clics qualifiés||Qualified clicks",
+         "text": "Seules les actions utiles comptent."
+        },
+        {
+         "icon": "fraude",
+         "title": "Anti-fraude||Anti-fraud",
+         "text": "Clics répétés et robots écartés."
+        },
+        {
+         "icon": "preuves",
+         "title": "Preuves vérifiées||Verified proof",
+         "text": "Captures contrôlées par la modération."
+        },
+        {
+         "icon": "tableau-de-bord",
+         "title": "Tableau de bord||Dashboard",
+         "text": "Clics, canaux et gains en direct."
+        },
+        {
+         "icon": "audience",
+         "title": "Audience réelle||Real audience",
+         "text": "Vos contacts, vos groupes, vos statuts."
+        },
+        {
+         "icon": "identites",
+         "title": "Données protégées||Protected data",
+         "text": "Numéros jamais revendus."
+        }
+       ]
+      },
+      {
+       "type": "cta",
+       "title": "Prêt à gagner avec vos partages ?||Ready to earn from sharing?",
+       "text": "Inscription gratuite, retrait en Mobile Money.",
+       "button": {
+        "label": "Créer mon compte||Create my account||N ka jatɔ dayɛlɛ",
+        "to": "inscription"
+       }
+      }
+     ]
+    },
+    {
+     "id": "annonceurs",
+     "title": "Annonceurs||Advertisers||Kɛnɛyalabagaw",
+     "icon": "entreprise",
+     "help": "Payez seulement les actions réelles de vos clients.",
+     "blocks": [
+      {
+       "type": "hero",
+       "eyebrow": "Pour les commerçants||For merchants",
+       "title": "Payez des actions, pas des vues.||Pay for actions, not views.",
+       "text": "Vos produits partagés par des diffuseurs vérifiés, sur WhatsApp, Facebook et TikTok.",
+       "buttons": [
+        {
+         "label": "Créer une campagne||Create a campaign",
+         "to": "inscription"
+        }
+       ],
+       "icon": "nouvelle-campagne"
+      },
+      {
+       "type": "cards",
+       "title": "Actions facturées||Billed actions",
+       "items": [
+        {
+         "icon": "accepter",
+         "title": "Message WhatsApp",
+         "text": "Le visiteur écrit au vendeur.",
+         "price": "À définir",
+         "badge": "Compté||Counted"
+        },
+        {
+         "icon": "publier",
+         "title": "Appel||Call",
+         "text": "Le visiteur appelle.",
+         "price": "À définir",
+         "badge": "Compté||Counted"
+        },
+        {
+         "icon": "journal",
+         "title": "Catalogue",
+         "text": "Ouverture du catalogue.",
+         "price": "À définir",
+         "badge": "Compté||Counted"
+        },
+        {
+         "icon": "vues",
+         "title": "Simple vue||Plain view",
+         "text": "Jamais facturée.",
+         "price": "0 F",
+         "badge": "Non compté||Not counted",
+         "tone": "mute"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "inscription",
+     "title": "Inscription||Sign up||Jatɔ",
+     "icon": "profil",
+     "help": "Écrivez votre nom et votre numéro, puis appuyez sur le bouton.||Write your name and number, then press the button.||I tɔgɔ ni i ka nimɔrɔ sɛbɛn, ka butɔn digi.",
+     "blocks": [
+      {
+       "type": "form",
+       "title": "Créer un compte diffuseur||Create a sharer account||Tilabaga jatɔ dayɛlɛ",
+       "text": "Code de vérification envoyé par SMS (simulé ici).",
+       "fields": [
+        {
+         "label": "Nom complet||Full name||Tɔgɔ",
+         "type": "text",
+         "required": true,
+         "placeholder": "Fatou Diarra"
+        },
+        {
+         "label": "Numéro Mobile Money||Mobile Money number||Telefɔni nimɔrɔ",
+         "type": "tel",
+         "required": true,
+         "placeholder": "+223 70 00 00 00"
+        },
+        {
+         "label": "Ville||City||Dugu",
+         "type": "select",
+         "options": [
+          "Bamako",
+          "Kayes",
+          "Sikasso",
+          "Ségou",
+          "Mopti"
+         ],
+         "required": true
+        },
+        {
+         "label": "Canal principal||Main channel",
+         "type": "select",
+         "options": [
+          "Statut WhatsApp",
+          "Groupes WhatsApp",
+          "Facebook",
+          "TikTok"
+         ]
+        }
+       ],
+       "submit": "Recevoir mon code||Get my code||N ka kodi sɔrɔ",
+       "success": "Compte créé. Code SMS envoyé au numéro indiqué.||Account created. SMS code sent.",
+       "backend": "simule"
+      }
+     ]
+    },
+    {
+     "id": "connexion",
+     "title": "Connexion||Log in||Don",
+     "icon": "cadenas",
+     "blocks": [
+      {
+       "type": "form",
+       "title": "Se connecter||Log in||Don",
+       "fields": [
+        {
+         "label": "Numéro||Number||Nimɔrɔ",
+         "type": "tel",
+         "required": true,
+         "placeholder": "+223 70 00 00 00"
+        }
+       ],
+       "submit": "Recevoir le code SMS||Get SMS code",
+       "success": "Code envoyé. Ouvrez l'application.||Code sent.",
+       "backend": "simule"
+      }
+     ]
+    }
+   ],
+   "app": [
+    {
+     "id": "a-accueil",
+     "title": "Accueil||Home||So",
+     "icon": "tableau-de-bord",
+     "help": "Voici vos gains et vos clics. Appuyez sur Retirer pour recevoir votre argent.||Here are your earnings and clicks.||I ka wari ni i ka digiliw filɛ.",
+     "blocks": [
+      {
+       "type": "balance",
+       "label": "Gains disponibles · exemple||Available earnings · sample||Wari bɛ yen",
+       "value": "12 450 FCFA",
+       "note": "Tarifs à définir, paiements bientôt actifs.",
+       "buttons": [
+        {
+         "label": "Retirer||Withdraw||A bɔ",
+         "to": "a-retraits"
+        },
+        {
+         "label": "Historique||History",
+         "to": "a-gains"
+        }
+       ]
+      },
+      {
+       "type": "stats",
+       "items": [
+        {
+         "icon": "accepter",
+         "value": "128",
+         "label": "Clics qualifiés||Qualified clicks"
+        },
+        {
+         "icon": "campagnes",
+         "value": "4",
+         "label": "Campagnes actives||Active campaigns"
+        },
+        {
+         "icon": "publier",
+         "value": "9",
+         "label": "Liens partagés||Links shared"
+        },
+        {
+         "icon": "audience",
+         "value": "6,6 %",
+         "label": "Taux d'action||Action rate"
+        }
+       ]
+      },
+      {
+       "type": "quick",
+       "title": "Actions rapides||Quick actions||Baara teliman",
+       "items": [
+        {
+         "icon": "campagnes",
+         "label": "Campagnes",
+         "to": "a-campagnes"
+        },
+        {
+         "icon": "publier",
+         "label": "Mon lien||My link"
+        },
+        {
+         "icon": "preuve",
+         "label": "Preuve||Proof"
+        },
+        {
+         "icon": "retrait",
+         "label": "Retirer||Withdraw",
+         "to": "a-retraits"
+        },
+        {
+         "icon": "piece-identite",
+         "label": "Identité||ID",
+         "to": "a-profil"
+        },
+        {
+         "icon": "selfie",
+         "label": "Selfie"
+        },
+        {
+         "icon": "gains",
+         "label": "Gains",
+         "to": "a-gains"
+        },
+        {
+         "icon": "info",
+         "label": "Aide||Help"
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "title": "Derniers clics qualifiés||Latest qualified clicks",
+       "items": [
+        {
+         "icon": "accepter",
+         "title": "Message WhatsApp envoyé",
+         "text": "Pagne wax · statut · il y a 4 min",
+         "badge": "+ compté",
+         "tone": ""
+        },
+        {
+         "icon": "gains",
+         "title": "Achat confirmé",
+         "text": "Crème karité · groupe · il y a 1 h",
+         "badge": "+ compté"
+        },
+        {
+         "icon": "journal",
+         "title": "Catalogue ouvert",
+         "text": "Pagne wax · Facebook · il y a 2 h",
+         "badge": "+ compté"
+        },
+        {
+         "icon": "fraude",
+         "title": "Clic écarté",
+         "text": "Doublon depuis le même appareil",
+         "badge": "Écarté",
+         "tone": "bad"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a-campagnes",
+     "title": "Campagnes||Campaigns||Kampaɲiw",
+     "icon": "campagnes",
+     "help": "Choisissez un produit et appuyez sur Partager.",
+     "blocks": [
+      {
+       "type": "chips",
+       "items": [
+        "Toutes||All||Bɛɛ",
+        "Mode||Fashion",
+        "Beauté||Beauty",
+        "Formation||Training",
+        "Alimentation||Food"
+       ]
+      },
+      {
+       "type": "cards",
+       "items": [
+        {
+         "icon": "entreprise",
+         "title": "Pagne wax 6 yards",
+         "text": "Boutique Sira · action : message WhatsApp",
+         "badge": "Active",
+         "button": {
+          "label": "Partager||Share||A tila",
+          "act": "Lien unique copié : fd-wax6"
+         }
+        },
+        {
+         "icon": "gains",
+         "title": "Crème karité bio",
+         "text": "Karité du Mandé · action : achat",
+         "badge": "Active",
+         "button": {
+          "label": "Partager||Share||A tila",
+          "act": "Lien unique copié : fd-karite"
+         }
+        },
+        {
+         "icon": "journal",
+         "title": "Formation couture",
+         "text": "Atelier Bazin · action : appel",
+         "badge": "Nouvelle||New",
+         "tone": "warn",
+         "button": {
+          "label": "Partager||Share||A tila",
+          "act": "Lien unique copié : fd-bazin"
+         }
+        },
+        {
+         "icon": "nouvelle-campagne",
+         "title": "Jus de bissap 1 L",
+         "text": "Délices de Kayes · action : catalogue",
+         "badge": "Active",
+         "button": {
+          "label": "Partager||Share||A tila",
+          "act": "Lien unique copié : fd-bissap"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a-gains",
+     "title": "Gains||Earnings||Sɔrɔ",
+     "icon": "gains",
+     "blocks": [
+      {
+       "type": "balance",
+       "label": "Gains du mois · exemple",
+       "value": "12 450 FCFA",
+       "note": "Montants d'exemple.",
+       "buttons": [
+        {
+         "label": "Retirer||Withdraw",
+         "to": "a-retraits"
+        }
+       ]
+      },
+      {
+       "type": "chart",
+       "title": "Par canal||By channel",
+       "items": [
+        {
+         "label": "Statut WhatsApp",
+         "value": 61,
+         "display": "61 %"
+        },
+        {
+         "label": "Groupes",
+         "value": 27,
+         "display": "27 %"
+        },
+        {
+         "label": "Facebook et TikTok",
+         "value": 12,
+         "display": "12 %"
+        }
+       ]
+      },
+      {
+       "type": "table",
+       "title": "Par campagne||By campaign",
+       "cols": [
+        "Campagne",
+        "Clics",
+        "Statut"
+       ],
+       "rows": [
+        [
+         "Pagne wax 6 yards",
+         "54",
+         "Exemple"
+        ],
+        [
+         "Crème karité bio",
+         "38",
+         "Exemple"
+        ],
+        [
+         "Formation couture",
+         "36",
+         "Exemple"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a-retraits",
+     "title": "Retraits||Payouts||Wari bɔli",
+     "icon": "retraits",
+     "help": "Pour retirer, vérifiez votre numéro, votre pièce et votre selfie.",
+     "blocks": [
+      {
+       "type": "list",
+       "title": "Avant le premier retrait||Before the first payout",
+       "items": [
+        {
+         "icon": "mobile-money",
+         "title": "Numéro Mobile Money",
+         "text": "+223 •• •• 41 27",
+         "badge": "Vérifié||Verified"
+        },
+        {
+         "icon": "piece-identite",
+         "title": "Pièce d'identité||ID document",
+         "text": "Contrôlée par l'équipe",
+         "badge": "Validée||Approved"
+        },
+        {
+         "icon": "selfie",
+         "title": "Selfie",
+         "text": "Photo de votre visage",
+         "badge": "À envoyer||To send",
+         "tone": "warn"
+        }
+       ]
+      },
+      {
+       "type": "form",
+       "title": "Demander un retrait||Request payout||Wari bɔli ɲini",
+       "fields": [
+        {
+         "label": "Montant (FCFA)||Amount (FCFA)||Hakɛ",
+         "type": "number",
+         "required": true,
+         "placeholder": "5000"
+        },
+        {
+         "label": "Opérateur||Operator",
+         "type": "select",
+         "options": [
+          "Orange Money",
+          "Moov Money",
+          "Wave"
+         ],
+         "required": true
+        }
+       ],
+       "submit": "Retirer||Withdraw||A bɔ",
+       "success": "Demande enregistrée. Paiements activés au lancement.||Request saved.",
+       "backend": "simule"
+      }
+     ]
+    },
+    {
+     "id": "a-profil",
+     "title": "Profil||Profile||Jatɔ",
+     "icon": "profil",
+     "blocks": [
+      {
+       "type": "profile",
+       "name": "Fatou Diarra",
+       "role": "Diffuseuse · Bamako",
+       "items": [
+        {
+         "icon": "identites",
+         "title": "Identité",
+         "text": "Pièce validée · selfie à envoyer",
+         "badge": "En cours",
+         "tone": "warn"
+        },
+        {
+         "icon": "mobile-money",
+         "title": "Mobile Money",
+         "text": "+223 •• •• 41 27",
+         "badge": "Vérifié"
+        },
+        {
+         "icon": "cadenas",
+         "title": "Confidentialité",
+         "text": "Votre numéro n'est jamais montré"
+        },
+        {
+         "icon": "parametres",
+         "title": "Paramètres",
+         "text": "Langue, notifications"
+        },
+        {
+         "icon": "telecharger",
+         "title": "Mes données",
+         "text": "Télécharger une copie"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "pro": {
+   "label": "Annonceur||Advertiser||Kɛnɛyalabaga",
+   "user": "Boutique Sira",
+   "app": [
+    {
+     "id": "p-tableau",
+     "title": "Tableau de bord||Dashboard||Kunnafoni",
+     "icon": "tableau-de-bord",
+     "blocks": [
+      {
+       "type": "stats",
+       "items": [
+        {
+         "icon": "accepter",
+         "value": "312",
+         "label": "Actions qualifiées"
+        },
+        {
+         "icon": "campagnes",
+         "value": "3",
+         "label": "Campagnes"
+        },
+        {
+         "icon": "audience",
+         "value": "47",
+         "label": "Diffuseurs actifs"
+        },
+        {
+         "icon": "portefeuille",
+         "value": "85 000 F",
+         "label": "Budget restant · exemple"
+        }
+       ]
+      },
+      {
+       "type": "chart",
+       "title": "Actions par type||Actions by type",
+       "items": [
+        {
+         "label": "Message WhatsApp",
+         "value": 168,
+         "display": "168"
+        },
+        {
+         "label": "Catalogue",
+         "value": 92,
+         "display": "92"
+        },
+        {
+         "label": "Appel",
+         "value": 52,
+         "display": "52"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-campagnes",
+     "title": "Campagnes||Campaigns",
+     "icon": "campagnes",
+     "blocks": [
+      {
+       "type": "table",
+       "title": "Mes campagnes||My campaigns",
+       "cols": [
+        "Produit",
+        "Action",
+        "Clics",
+        "Statut"
+       ],
+       "rows": [
+        [
+         "Pagne wax 6 yards",
+         "WhatsApp",
+         "168",
+         "Active"
+        ],
+        [
+         "Wax premium",
+         "Catalogue",
+         "92",
+         "Active"
+        ],
+        [
+         "Promo Tabaski",
+         "Appel",
+         "52",
+         "En pause"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-nouvelle",
+     "title": "Nouvelle campagne||New campaign",
+     "icon": "nouvelle-campagne",
+     "blocks": [
+      {
+       "type": "form",
+       "title": "Créer une campagne||Create a campaign",
+       "fields": [
+        {
+         "label": "Produit||Product",
+         "type": "text",
+         "required": true,
+         "placeholder": "Pagne wax 6 yards"
+        },
+        {
+         "label": "Action payée||Paid action",
+         "type": "select",
+         "options": [
+          "Message WhatsApp",
+          "Appel",
+          "Catalogue",
+          "Achat"
+         ],
+         "required": true
+        },
+        {
+         "label": "Budget (FCFA)",
+         "type": "number",
+         "required": true,
+         "placeholder": "50000"
+        },
+        {
+         "label": "Description",
+         "type": "textarea"
+        }
+       ],
+       "submit": "Envoyer à la modération||Send for review",
+       "success": "Campagne envoyée à la modération.",
+       "backend": "simule"
+      }
+     ]
+    },
+    {
+     "id": "p-paiement",
+     "title": "Paiement||Billing",
+     "icon": "factures",
+     "blocks": [
+      {
+       "type": "balance",
+       "label": "Budget disponible · exemple",
+       "value": "85 000 FCFA",
+       "note": "Recharge Mobile Money bientôt active.",
+       "buttons": [
+        {
+         "label": "Recharger||Top up",
+         "act": "Recharge simulée"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "admin": {
+   "label": "Administration||Admin||Ɲɛmɔgɔya",
+   "user": "Équipe Vupay",
+   "app": [
+    {
+     "id": "ad-vue",
+     "title": "Vue d'ensemble||Overview",
+     "icon": "tableau-de-bord",
+     "blocks": [
+      {
+       "type": "stats",
+       "items": [
+        {
+         "icon": "utilisateurs",
+         "value": "1 284",
+         "label": "Diffuseurs"
+        },
+        {
+         "icon": "entreprise",
+         "value": "63",
+         "label": "Annonceurs"
+        },
+        {
+         "icon": "fraude",
+         "value": "2,1 %",
+         "label": "Clics écartés"
+        },
+        {
+         "icon": "moderation",
+         "value": "14",
+         "label": "À modérer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ad-moderation",
+     "title": "Modération",
+     "icon": "moderation",
+     "blocks": [
+      {
+       "type": "list",
+       "title": "File de modération||Review queue",
+       "items": [
+        {
+         "icon": "nouvelle-campagne",
+         "title": "Campagne · Promo Tabaski",
+         "text": "Boutique Sira",
+         "badge": "À valider",
+         "tone": "warn"
+        },
+        {
+         "icon": "preuve",
+         "title": "Preuve · capture statut",
+         "text": "Fatou Diarra",
+         "badge": "À valider",
+         "tone": "warn"
+        },
+        {
+         "icon": "selfie",
+         "title": "Selfie · identité",
+         "text": "Moussa Keïta",
+         "badge": "À valider",
+         "tone": "warn"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ad-fraude",
+     "title": "Anti-fraude||Fraud",
+     "icon": "fraude",
+     "blocks": [
+      {
+       "type": "table",
+       "title": "Alertes||Alerts",
+       "cols": [
+        "Lien",
+        "Motif",
+        "Clics",
+        "Décision"
+       ],
+       "rows": [
+        [
+         "fd-wax6",
+         "Même appareil",
+         "12",
+         "Écartés"
+        ],
+        [
+         "mk-karite",
+         "Robot suspect",
+         "40",
+         "Bloqué"
+        ],
+        [
+         "aa-bazin",
+         "Rafale 1 min",
+         "8",
+         "À revoir"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ad-retraits",
+     "title": "Retraits||Payouts",
+     "icon": "retraits",
+     "blocks": [
+      {
+       "type": "table",
+       "title": "Demandes||Requests",
+       "cols": [
+        "Diffuseur",
+        "Montant",
+        "Opérateur",
+        "Statut"
+       ],
+       "rows": [
+        [
+         "Fatou Diarra",
+         "12 450 F",
+         "Orange Money",
+         "Identité incomplète"
+        ],
+        [
+         "Awa Traoré",
+         "8 000 F",
+         "Moov Money",
+         "Prêt"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
