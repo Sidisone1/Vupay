@@ -17,7 +17,8 @@ export default function ChoisirProfil({ searchParams }: { searchParams: { espace
             <input type="radio" name="espace" value={id} defaultChecked={id === selection} className="h-4 w-4 accent-vupay-primaire" />
           </label>
         ))}
-        <button className={`${boutonPublic} w-full`}>Continuer</button>
+        <button formAction="/demo" className={`${boutonPublic} w-full`}>Essayer sans SMS</button>
+        <button className="w-full rounded-xl border border-vupay-trait bg-white p-3 text-sm font-bold">Connexion par SMS</button>
       </form>
     </ParcoursPublic>
   );

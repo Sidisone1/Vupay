@@ -54,7 +54,7 @@ export function peutSoumettreCampagne(u: Utilisateur, statutEntreprise: StatutKy
 // Accès aux pages ----------------------------------------------------------------------
 
 /** Pages ouvertes à tous, connectés ou non. */
-const PAGES_PUBLIQUES = [/^\/$/, /^\/(choisir-profil|comment-ca-marche)$/, /^\/connexion(\/|$)/, /^\/c\//, /^\/p\//, /^\/api\/webhooks\//, /^\/suspendu$/, /^\/deconnexion$/];
+const PAGES_PUBLIQUES = [/^\/$/, /^\/(choisir-profil|comment-ca-marche|demo)$/, /^\/connexion(\/|$)/, /^\/c\//, /^\/p\//, /^\/api\/webhooks\//, /^\/suspendu$/, /^\/deconnexion$/];
 
 /** Pages admin et permission exigée ; les autres pages admin demandent seulement le rôle admin. */
 const PAGES_ADMIN: [RegExp, PermissionAdmin][] = [

@@ -28,6 +28,10 @@ La branche `codex/vupay-canva-preview` reprend les maquettes Canva pour l’accu
 
 À vérifier ensuite sur téléphone : les deux parcours de choix de profil, puis l’authentification réelle après configuration de Supabase et du fournisseur SMS. Les espaces métier et le design des autres écrans restent à valider.
 
+### Parcours d’essai sans SMS
+
+Le bouton « Essayer sans SMS » ouvre `/demo`. Dans un même navigateur, créer une campagne fictive côté annonceur, simuler une action côté diffuseur et revenir voir le résultat côté annonceur. La démo conserve les données dans le stockage local. L’essai des parcours connectés reste à faire avec une configuration d’authentification opérationnelle.
+
 ## Infrastructure
 
 | Élément | État |

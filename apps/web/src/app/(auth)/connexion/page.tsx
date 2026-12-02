@@ -1,4 +1,5 @@
-import { ParcoursPublic } from "@/components/ParcoursPublic";
+import Link from "next/link";
+import { boutonPublic, ParcoursPublic } from "@/components/ParcoursPublic";
 import { supabaseConfigure } from "@/lib/supabase/utilisateur";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 
@@ -16,6 +17,9 @@ export default function Connexion({ searchParams }: { searchParams: { suite?: st
           La connexion par téléphone est indisponible sur cet aperçu.
         </p>
       )}
+      <Link href={`/demo?espace=${espace ?? "annonceur"}`} className={`${boutonPublic} mt-6`}>
+        Essayer sans SMS
+      </Link>
     </ParcoursPublic>
   );
 }
