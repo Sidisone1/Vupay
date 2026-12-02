@@ -1,4 +1,15 @@
-# Connexion par SMS — Orange (Mali)
+# Connexion par SMS
+
+## Configuration retenue le 2 décembre 2026 — Twilio
+
+1. Dans Twilio, créer ou sélectionner un **Messaging Service**, lui ajouter un expéditeur SMS et vérifier que l’envoi vers le Mali (+223) est autorisé.
+2. Dans Supabase **vupay-v2 → Authentication → Sign In / Providers → Phone**, activer **Phone**, choisir **Twilio** et renseigner l’**Account SID**, l’**Auth Token** et le **Messaging Service SID**. Enregistrer. L’Auth Token reste dans Supabase.
+3. Dans **Authentication → Auth Hooks**, vérifier que le hook **Send SMS** est désactivé pour que Supabase utilise Twilio directement.
+4. Dans l’aperçu Vercel, demander un code avec un numéro autorisé, vérifier sa réception, puis confirmer que la saisie ouvre l’espace choisi.
+
+Référence : [connexion par téléphone dans Supabase](https://supabase.com/docs/guides/auth/phone-login).
+
+## Ancienne configuration prévue — Orange (Mali)
 
 ## Le choix : l'API SMS d'Orange
 

@@ -11,7 +11,7 @@ Reprises du cahier des charges. À trancher avant ou pendant le lot 1.
 | 5 | Pays de lancement | Mali seul, ou Mali + Côte d'Ivoire | Ouvert |
 | 6 | Annonceurs pilotes | Trouver 3 à 5 annonceurs avant le développement | À faire |
 | 7 | Structure juridique | Entreprise individuelle ou société (SARL/SAS) pour le multi-pays | Ouvert |
-| 8 | Fournisseur OTP | WhatsApp Business API ou SMS local | Ouvert |
+| 8 | Fournisseur OTP | Twilio SMS dans Supabase Auth | Choisi, configuration à terminer |
 
 ## Décisions prises
 
@@ -25,3 +25,5 @@ Reprises du cahier des charges. À trancher avant ou pendant le lot 1.
 | 30/11/2026 | **Durée de parrainage fixée par l'annonceur pour chaque article** (7 jours, 30 jours ou autre) | Dernier clic avant l'achat ; un seul diffuseur par vente |
 | 30/11/2026 | **Produits numériques** vendus et payés sur Vupay, affiliation ouverte à tous : **PDF au lancement**, vidéo prévue mais désactivée | Section 4 du cahier des charges V3 |
 | 30/11/2026 | Ventes hors application tracées par un **ticket de parrainage** unique (code + QR) | Réserve minimale de **3 commissions** par article, rechargée au fur et à mesure |
+
+| 02/12/2026 | **Fournisseur SMS de connexion : Twilio** | Configurer le fournisseur Twilio natif dans Supabase Auth. Voir [Connexion par SMS](CONNEXION_SMS.md). |
