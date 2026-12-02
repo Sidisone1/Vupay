@@ -1,11 +1,13 @@
 # Connexion par SMS
 
-## Configuration retenue le 2 décembre 2026 — Twilio
+## Configuration retenue le 2 décembre 2026 — MessageBird
 
-1. Dans Twilio, créer ou sélectionner un **Messaging Service**, lui ajouter un expéditeur SMS et vérifier que l’envoi vers le Mali (+223) est autorisé.
-2. Dans Supabase **vupay-v2 → Authentication → Sign In / Providers → Phone**, activer **Phone**, choisir **Twilio** et renseigner l’**Account SID**, l’**Auth Token** et le **Messaging Service SID**. Enregistrer. L’Auth Token reste dans Supabase.
-3. Dans **Authentication → Auth Hooks**, vérifier que le hook **Send SMS** est désactivé pour que Supabase utilise Twilio directement.
+1. Dans MessageBird (Bird), préparer une clé d’accès et un expéditeur SMS autorisé pour le Mali (+223).
+2. Dans Supabase **vupay-v2 → Authentication → Sign In / Providers → Phone**, activer **Phone**, sélectionner **MessageBird**, saisir l’**Access Key** et l’**Originator** (l’expéditeur), puis enregistrer. La clé se saisit directement dans Supabase.
+3. Dans **Authentication → Auth Hooks**, vérifier que **Send SMS** est désactivé pour que Supabase appelle directement MessageBird.
 4. Dans l’aperçu Vercel, demander un code avec un numéro autorisé, vérifier sa réception, puis confirmer que la saisie ouvre l’espace choisi.
+
+Vérification du 2 décembre 2026 : l’API Supabase indique que **Phone** est encore désactivé. L’envoi par MessageBird reste à tester après enregistrement.
 
 Référence : [connexion par téléphone dans Supabase](https://supabase.com/docs/guides/auth/phone-login).
 
