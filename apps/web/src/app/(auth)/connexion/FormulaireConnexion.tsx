@@ -32,16 +32,21 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
     }
     setErreur(null);
     setEnvoi(true);
-    const { error } = await supabaseNavigateur().auth.signInWithOtp({ phone: numero.e164, options: { channel: "sms" } });
-    setEnvoi(false);
-    if (error) {
-      setErreur("Le code n'a pas pu être envoyé. Vérifiez le numéro ou réessayez dans une minute.");
-      return;
+    try {
+      const { error } = await supabaseNavigateur().auth.signInWithOtp({ phone: numero.e164, options: { channel: "sms" } });
+      if (error) {
+        setErreur("Le code n'a pas pu être envoyé. Vérifiez le numéro ou réessayez dans une minute.");
+        return;
+      }
+      setTelephone(numero.e164);
+      setCode("");
+      setAttente(DELAI_RENVOI);
+      setEtape("code");
+    } catch {
+      setErreur("Impossible d'envoyer le code pour le moment. Réessayez dans un instant.");
+    } finally {
+      setEnvoi(false);
     }
-    setTelephone(numero.e164);
-    setCode("");
-    setAttente(DELAI_RENVOI);
-    setEtape("code");
   }
 
   async function verifierCode(e: React.FormEvent) {
@@ -52,17 +57,22 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
     }
     setErreur(null);
     setEnvoi(true);
-    const { error } = await supabaseNavigateur().auth.verifyOtp({ phone: telephone, token: code.trim(), type: "sms" });
-    setEnvoi(false);
-    if (error) {
-      setErreur("Code incorrect ou expiré.");
-      return;
+    try {
+      const { error } = await supabaseNavigateur().auth.verifyOtp({ phone: telephone, token: code.trim(), type: "sms" });
+      if (error) {
+        setErreur("Code incorrect ou expiré.");
+        return;
+      }
+      const params = new URLSearchParams();
+      if (suite) params.set("suite", suite);
+      if (espace) params.set("espace", espace);
+      // Rechargement complet : le serveur relit la session et oriente selon les droits.
+      window.location.assign(`/bienvenue${params.size ? `?${params}` : ""}`);
+    } catch {
+      setErreur("Impossible de vérifier le code pour le moment. Réessayez dans un instant.");
+    } finally {
+      setEnvoi(false);
     }
-    const params = new URLSearchParams();
-    if (suite) params.set("suite", suite);
-    if (espace) params.set("espace", espace);
-    // Rechargement complet : le serveur relit la session et oriente selon les droits.
-    window.location.assign(`/bienvenue${params.size ? `?${params}` : ""}`);
   }
 
   const champ = "mt-1 block min-h-12 w-full rounded-xl border border-vupay-trait bg-white px-3 text-base";
