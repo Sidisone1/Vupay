@@ -2,6 +2,17 @@
 
 Document de reprise : toute personne ou toute IA qui reprend le projet commence ici, puis lit `AGENTS.md`.
 
+## Point de reprise — 2 décembre 2026
+
+Branche de travail : `codex/attribution-affiliation-v3`.
+
+- [Attribution V3](../apps/web/src/lib/attribution-affiliation.ts) : un code promo vérifié pour l'article prime sur le dernier clic rattaché à l'acheteur pendant la fenêtre de parrainage. Un auto-achat ne donne aucune attribution.
+- La fenêtre expire à la fin du nombre de jours configuré. Si deux diffuseurs ont le même horodatage pour le dernier clic, l'achat reste sans attribution.
+- [Tests d'attribution](../apps/web/src/lib/attribution-affiliation.test.ts) : priorité du code, article et fenêtre, auto-achat, clics simultanés et durée invalide.
+- Vérification locale : 94 tests Vitest réussis, vérification TypeScript et compilation Next.js réussies.
+- Prochaine étape : persister les parrainages par article côté serveur, puis brancher cette règle à la confirmation d'un achat. Le test de bout en bout attend ce branchement et une vente de test avec clic et code promo.
+- Vercel : le dernier déploiement vérifié de `vupay-preview` provient de `Sidisone1/SS-DROPSHIP`. Pour un aperçu Vupay, il faut un déploiement issu de `Sidisone1/Vupay`, avec `apps/web` comme dossier de l'application.
+
 ## Le produit en une phrase
 
 Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et des **diffuseurs** (particuliers) qui partagent des publicités dans leurs statuts WhatsApp, Instagram ou Facebook. Le lien du diffuseur ouvre une **fiche produit Vupay** ; seules les **actions qualifiées** sur cette fiche (numéro WhatsApp, catalogue, message, achat) pourront être rémunérées. **Les vues et les simples visites ne sont jamais payées.**
