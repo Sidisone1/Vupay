@@ -54,7 +54,7 @@ describe("espaces et actions", () => {
 
 describe("accès aux pages", () => {
   it("les pages publiques sont ouvertes à tous", () => {
-    for (const chemin of ["/", "/connexion", "/c/ab12cd", "/p/produit", "/api/webhooks/paiements", "/deconnexion"]) {
+    for (const chemin of ["/", "/choisir-profil", "/comment-ca-marche", "/connexion", "/c/ab12cd", "/p/produit", "/api/webhooks/paiements", "/deconnexion"]) {
       expect(accesPage(null, chemin)).toEqual({ autorise: true });
     }
   });

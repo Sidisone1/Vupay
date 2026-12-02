@@ -1,42 +1,33 @@
-import Image from "next/image";
 import Link from "next/link";
+import { boutonPublic, CarteParcours, ParcoursPublic } from "@/components/ParcoursPublic";
 
 export default function Accueil() {
   return (
-    <main className="mx-auto min-h-screen max-w-lg overflow-hidden bg-vupay-fond text-vupay-encre">
-      <header className="border-b-4 border-vupay-ocre bg-vupay-primaire p-6 text-white">
-        <div className="flex items-center gap-3">
-          <Image src="/icones/vupay/statut-story.png" width={56} height={56} alt="" className="rounded-xl" />
-          <span className="text-3xl font-black tracking-tight">Vupay</span>
+    <ParcoursPublic titre="Bienvenue sur Vupay" icone="principale/accueil">
+      <div className="space-y-3">
+        <section className="rounded-2xl border border-[#e2cfaa] bg-[#f4e9d3] px-4 py-5 text-center">
+          <p className="text-[40px] font-extrabold leading-none text-[#005f35]">Vupay</p>
+          <h2 className="mt-2 text-[29px] font-extrabold leading-tight">Diffusez. Attirez.<br />Gagnez.</h2>
+          <p className="mx-auto mt-2 max-w-xs text-sm">La publicité sociale qui connecte entreprises, diffuseurs et clients.</p>
+        </section>
+        <div className="grid grid-cols-2 gap-2 text-center">
+          <div className="rounded-2xl border border-[#ecd4ad] bg-white px-2 py-3">
+            <p className="text-xs text-vupay-doux">Pour les marques</p>
+            <p className="mt-2 font-extrabold text-vupay-primaire">Plus de contacts</p>
+          </div>
+          <div className="rounded-2xl border border-[#ecd4ad] bg-white px-2 py-3">
+            <p className="text-xs text-vupay-doux">Pour les partenaires</p>
+            <p className="mt-2 font-extrabold text-vupay-primaire">Des gains validés</p>
+          </div>
         </div>
-        <p className="mt-2 text-sm">Diffusez • Attirez • Développez votre activité</p>
-      </header>
-      <section className="space-y-5 px-5 py-8">
-        <h1 className="text-3xl font-black leading-tight text-vupay-primaire">Transformez vos partages en opportunités</h1>
-        <p className="text-base leading-relaxed">Vupay connecte entreprises, diffuseurs et clients grâce à des campagnes publicitaires avec des liens traçables.</p>
-        <div className="grid grid-cols-3 gap-2 text-center">
-          {[
-            ["/icones/vupay/campagne.png","Diffusez"],
-            ["/icones/vupay/clic-lien.png","Contacts"],
-            ["/icones/vupay/portefeuille.png","Gains"],
-          ].map(([src, label]) => (
-            <div key={label} className="flex min-w-0 flex-col items-center gap-2 rounded-2xl bg-white p-3 shadow-sm">
-              <Image src={src} width={52} height={52} alt="" className="h-12 w-12 object-contain" />
-              <span className="text-sm font-bold">{label}</span>
-            </div>
-          ))}
-        </div>
-        <Link href="/connexion?espace=annonceur" className="flex min-h-14 items-center gap-3 rounded-2xl bg-vupay-primaire px-4 py-3 font-bold text-white">
-          <Image src="/icones/vupay/annonceur.png" width={44} height={44} alt="" className="h-11 w-11 object-contain" />
-          <span>Je suis une entreprise</span>
-        </Link>
-        <Link href="/connexion" className="flex min-h-14 items-center gap-3 rounded-2xl bg-vupay-ocre px-4 py-3 font-bold text-vupay-encre">
-          <Image src="/icones/principale/compte.png" width={44} height={44} alt="" className="h-11 w-11 object-contain" />
-          <span>Je veux diffuser des publicités</span>
-        </Link>
-        <p className="text-center text-sm text-vupay-doux">Les vues et simples visites ne sont pas rémunérées. Les gains dépendent des interactions qualifiées vérifiées.</p>
-        <p className="text-center text-xs text-vupay-doux">Vupay est une plateforme publicitaire, pas un service de paiement.</p>
-      </section>
-    </main>
+        <CarteParcours titre="Je suis une entreprise" texte="Créer et financer une campagne" icone="vupay/annonceur" href="/choisir-profil?espace=annonceur" />
+        <CarteParcours titre="Je veux gagner de l’argent" texte="Partager des publicités sur mes réseaux" icone="vupay/parrainage" href="/choisir-profil?espace=diffuseur" />
+        <Link href="/choisir-profil" className={boutonPublic}>Commencer</Link>
+        <nav aria-label="Découvrir Vupay" className="flex flex-wrap justify-center gap-x-5 gap-y-2 rounded-xl bg-[#eaf2e2] p-3 text-sm font-semibold text-vupay-primaire">
+          <Link href="/comment-ca-marche" className="hover:underline">Comment ça marche ?</Link>
+          <Link href="/connexion" className="hover:underline">Se connecter</Link>
+        </nav>
+      </div>
+    </ParcoursPublic>
   );
 }

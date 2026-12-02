@@ -22,6 +22,12 @@ Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et d
 | 7. Pilote Bamako | À planifier | — |
 | 8. Expansion | Plus tard | — |
 
+## Aperçu Bogolan — 2 décembre 2026
+
+La branche `codex/vupay-canva-preview` reprend les maquettes Canva pour l’accueil, le choix du profil et l’explication du parcours. Le profil choisi est transmis à la connexion par téléphone. La version de test utilise le projet Vercel `sikida-sugu/vupay-bogolan`, relié au dépôt `Sidisone1/Vupay` avec `apps/web` comme dossier racine.
+
+À vérifier ensuite sur téléphone : les deux parcours de choix de profil, puis l’authentification réelle après configuration de Supabase et du fournisseur SMS. Les espaces métier et le design des autres écrans restent à valider.
+
 ## Infrastructure
 
 | Élément | État |
@@ -30,7 +36,7 @@ Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et d
 | Base | Supabase **vupay-v2** (Paris, `pwubrzwwbbmwagehdzfq`), migrations `0001` à `0006` appliquées, identiques au dépôt |
 | Ancien projet Supabase « vupay » (Londres) | Version antérieure, vide, non utilisée ; à supprimer par le porteur du projet |
 | SMS de connexion | Fonction `envoyer-sms` (Orange) déployée, inactive tant que le compte Orange Developer n'est pas branché (`docs/CONNEXION_SMS.md`) |
-| Site en ligne (Vercel) | **Pas encore créé** : le connecteur n'a pas le droit ; à faire par le porteur (`docs/MISE_EN_SERVICE.md`) |
+| Site en ligne (Vercel) | Projet d’aperçu `vupay-bogolan` créé. Supabase et SMS à configurer. |
 
 ## Tests
 
