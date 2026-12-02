@@ -1,0 +1,865 @@
+[
+  {
+    "slug": "bienvenue-sur-vupay",
+    "group": "PUBLIC",
+    "title": "Bienvenue sur Vupay",
+    "lines": [
+      "Vupay",
+      "Diffusez. Attirez. Gagnez.",
+      "La publicité sociale qui connecte entreprises, diffuseurs et clients.",
+      "Pour les marques",
+      "Plus de contacts",
+      "Pour les partenaires",
+      "Des gains validés",
+      "Je suis une entreprise",
+      "Créer et financer une campagne",
+      "Je veux gagner de l’argent",
+      "Partager des publicités sur mes réseaux",
+      "Commencer",
+      "Français • English • Bamanankan • Español • Português"
+    ]
+  },
+  {
+    "slug": "comment-ca-marche",
+    "group": "PUBLIC",
+    "title": "Comment ça marche ?",
+    "lines": [
+      "1. L’entreprise lance une campagne",
+      "Visuel, destination, budget à définir",
+      "2. Le partenaire diffuse",
+      "Lien unique dans un statut ou une story",
+      "3. Le visiteur découvre",
+      "Page de présentation Vupay",
+      "4. Le visiteur contacte ou achète",
+      "WhatsApp, catalogue ou boutique",
+      "5. Vupay vérifie les clics",
+      "Seules les actions valides sont rémunérées",
+      "Créer mon compte"
+    ]
+  },
+  {
+    "slug": "choisir-mon-profil",
+    "group": "INSCRIPTION",
+    "title": "Choisir mon profil",
+    "lines": [
+      "Un seul compte permet d’activer les deux profils.",
+      "Entreprise • Annonceur",
+      "Attirez des clients avec vos campagnes",
+      "Diffuseur • Partenaire",
+      "Partagez les publicités et gagnez",
+      "Continuer"
+    ]
+  },
+  {
+    "slug": "creer-un-compte",
+    "group": "INSCRIPTION",
+    "title": "Créer un compte",
+    "lines": [
+      "1 Informations",
+      "2 Vérification",
+      "3 Profil",
+      "Nom et prénom",
+      "Ali Dramé",
+      "Téléphone",
+      "+223 70 00 00 00",
+      "Adresse e-mail (facultatif)",
+      "exemple@vupay.com",
+      "Mot de passe",
+      "••••••••",
+      "Suivant",
+      "En continuant, vous acceptez les conditions d’utilisation."
+    ]
+  },
+  {
+    "slug": "verification-du-compte",
+    "group": "INSCRIPTION",
+    "title": "Vérification du compte",
+    "lines": [
+      "✓ Informations",
+      "2 Vérification",
+      "3 Profil",
+      "Code SMS",
+      "Saisissez le code envoyé au +223 70 00 00 00.",
+      "4",
+      "7",
+      "2",
+      "9",
+      "6",
+      "1",
+      "Renvoyer le code",
+      "Disponible après le délai de sécurité",
+      "Vérifier et continuer"
+    ]
+  },
+  {
+    "slug": "finaliser-mon-profil",
+    "group": "INSCRIPTION",
+    "title": "Finaliser mon profil",
+    "lines": [
+      "✓ Informations",
+      "✓ Vérification",
+      "3 Profil",
+      "Entreprise — Annonceur",
+      "Je veux promouvoir mes offres",
+      "Diffuseur — Partenaire",
+      "Je souhaite diffuser des publicités",
+      "Pays",
+      "🇲🇱 Mali",
+      "Langue",
+      "Français",
+      "Créer mon compte"
+    ]
+  },
+  {
+    "slug": "se-connecter",
+    "group": "COMPTE",
+    "title": "Se connecter",
+    "lines": [
+      "Téléphone ou adresse e-mail",
+      "+223 70 00 00 00",
+      "Mot de passe",
+      "••••••••",
+      "Mot de passe oublié ?",
+      "Se connecter",
+      "Continuer avec Google",
+      "Continuer avec Apple",
+      "Créer un compte"
+    ]
+  },
+  {
+    "slug": "mot-de-passe-oublie",
+    "group": "COMPTE",
+    "title": "Mot de passe oublié",
+    "lines": [
+      "Téléphone ou e-mail",
+      "+223 70 00 00 00",
+      "Un code temporaire vous sera envoyé.",
+      "Recevoir mon code"
+    ]
+  },
+  {
+    "slug": "choisir-la-langue",
+    "group": "COMPTE",
+    "title": "Choisir la langue",
+    "lines": [
+      "Afrique",
+      "Europe",
+      "Asie",
+      "Français",
+      "Bamanankan",
+      "English",
+      "Español",
+      "Português",
+      "Italiano",
+      "العربية",
+      "中文",
+      "Deutsch"
+    ]
+  },
+  {
+    "slug": "verifier-mon-identite",
+    "group": "COMPTE",
+    "title": "Vérifier mon identité",
+    "lines": [
+      "Pièce",
+      "Selfie",
+      "Validation",
+      "Choisir une pièce d’identité",
+      "Carte nationale ou passeport",
+      "Prendre une photo de la pièce",
+      "Masquer les données non nécessaires",
+      "Prendre un selfie",
+      "Comparer avec la pièce",
+      "Documents privés. Vérification obligatoire avant le retrait.",
+      "Envoyer pour vérification"
+    ]
+  },
+  {
+    "slug": "tableau-de-bord",
+    "group": "DIFFUSEUR",
+    "title": "Tableau de bord",
+    "lines": [
+      "Bonjour Ali Dramé",
+      "Espace Diffuseur (Partenaire)",
+      "Mes gains disponibles",
+      "12 500 FCFA",
+      "Retirer",
+      "Clics qualifiés",
+      "256",
+      "Campagnes actives",
+      "4",
+      "Gains en attente",
+      "2 500 F",
+      "Campagnes disponibles",
+      "Offres à découvrir",
+      "Mes statistiques",
+      "Contacts, clics et gains",
+      "Notifications",
+      "Vos alertes récentes"
+    ]
+  },
+  {
+    "slug": "campagnes-disponibles",
+    "group": "DIFFUSEUR",
+    "title": "Campagnes disponibles",
+    "lines": [
+      "Toutes",
+      "Produits",
+      "Services",
+      "Événements",
+      "Artisanat du Mali",
+      "Catalogue WhatsApp • Récompense à définir",
+      "Téléphones & accessoires",
+      "Offre du moment • Récompense à définir",
+      "Produits locaux",
+      "Alimentation • Récompense à définir",
+      "Services et commerce",
+      "Campagne locale • Récompense à définir",
+      "Gains basés sur les clics qualifiés, jamais sur de simples vues."
+    ]
+  },
+  {
+    "slug": "detail-d-une-campagne",
+    "group": "DIFFUSEUR",
+    "title": "Détail d’une campagne",
+    "lines": [
+      "Artisanat du Mali",
+      "Découvrez notre nouveau catalogue de sacs et tissus Bogolan.",
+      "Durée",
+      "7 jours",
+      "Réseaux",
+      "WhatsApp, IG",
+      "Récompense",
+      "À définir",
+      "Votre mission",
+      "1. Acceptez la campagne. 2. Téléchargez le visuel. 3. Publiez avec votre lien unique. 4. Consultez les clics validés.",
+      "Les destinations sont suivies : numéro, catalogue, message et achat.",
+      "Accepter la campagne"
+    ]
+  },
+  {
+    "slug": "campagne-acceptee",
+    "group": "DIFFUSEUR",
+    "title": "Campagne acceptée",
+    "lines": [
+      "Votre lien personnel",
+      "vupay.app/c/ALD-4821",
+      "Voir le visuel publicitaire",
+      "Image et texte prêts à partager",
+      "Copier mon lien",
+      "Lien propre au diffuseur",
+      "Instructions de diffusion",
+      "Respectez les règles des réseaux",
+      "Partager la campagne"
+    ]
+  },
+  {
+    "slug": "partager-la-campagne",
+    "group": "DIFFUSEUR",
+    "title": "Partager la campagne",
+    "lines": [
+      "Campagne : Artisanat du Mali",
+      "Lien unique : vupay.app/c/ALD-4821",
+      "WhatsApp",
+      "Instagram",
+      "Facebook",
+      "Publier sur WhatsApp",
+      "Statut avec lien personnel",
+      "Copier le lien pour Instagram",
+      "Sticker lien si disponible",
+      "Partager via Facebook",
+      "Utiliser les options autorisées",
+      "Télécharger le visuel",
+      "Contenu sponsorisé identifié",
+      "Suivre mes interactions"
+    ]
+  },
+  {
+    "slug": "confirmation-de-diffusion",
+    "group": "DIFFUSEUR",
+    "title": "Confirmation de diffusion",
+    "lines": [
+      "Publication à déclarer",
+      "Confirmez lorsque le statut est réellement publié.",
+      "Réseau utilisé",
+      "WhatsApp",
+      "Heure de publication",
+      "À confirmer",
+      "Ajouter une preuve facultative",
+      "Capture de publication pour la modération",
+      "Confirmer la publication",
+      "Vupay ne prétend pas publier automatiquement à votre place."
+    ]
+  },
+  {
+    "slug": "mes-campagnes",
+    "group": "DIFFUSEUR",
+    "title": "Mes campagnes",
+    "lines": [
+      "En cours",
+      "Terminées",
+      "En attente",
+      "Artisanat du Mali",
+      "Active • Clics en cours de vérification",
+      "Téléphones & accessoires",
+      "Campagne terminée",
+      "Produits locaux",
+      "En attente de publication",
+      "Voir les campagnes disponibles"
+    ]
+  },
+  {
+    "slug": "mes-clics-qualifies",
+    "group": "DIFFUSEUR",
+    "title": "Mes clics qualifiés",
+    "lines": [
+      "Visites",
+      "1 250",
+      "Contacts valides",
+      "256",
+      "En contrôle",
+      "18",
+      "Types de clics",
+      "WhatsApp : numéro",
+      "82",
+      "Catalogue WhatsApp",
+      "65",
+      "Envoyer un message",
+      "71",
+      "Acheter",
+      "38",
+      "Statistiques de démonstration, sans garantie d’achat ou de message envoyé."
+    ]
+  },
+  {
+    "slug": "mes-gains",
+    "group": "DIFFUSEUR",
+    "title": "Mes gains",
+    "lines": [
+      "Solde disponible",
+      "12 500 FCFA",
+      "Validés",
+      "10 000 F",
+      "En attente",
+      "2 500 F",
+      "Gain • Artisanat du Mali",
+      "Clics qualifiés",
+      "À valider",
+      "Gain • Téléphones",
+      "Clics qualifiés",
+      "À valider",
+      "Historique de mes gains",
+      "Par date et campagne",
+      "Demander un retrait"
+    ]
+  },
+  {
+    "slug": "demander-un-retrait",
+    "group": "DIFFUSEUR",
+    "title": "Demander un retrait",
+    "lines": [
+      "Disponible pour retrait",
+      "12 500 FCFA",
+      "Opérateur",
+      "À sélectionner",
+      "Numéro de retrait",
+      "+223 70 00 00 00",
+      "Montant",
+      "À saisir",
+      "Frais et seuil minimum à définir. Identité vérifiée exigée.",
+      "Vérifier ma demande"
+    ]
+  },
+  {
+    "slug": "suivi-des-retraits",
+    "group": "DIFFUSEUR",
+    "title": "Suivi des retraits",
+    "lines": [
+      "Tous",
+      "En cours",
+      "Payés",
+      "Échoués",
+      "Demande de retrait",
+      "Montant : démonstration",
+      "En cours",
+      "Opération précédente",
+      "Référence de paiement disponible",
+      "Payée",
+      "Signaler un problème",
+      "Échec ou retard opérateur"
+    ]
+  },
+  {
+    "slug": "mon-profil-diffuseur",
+    "group": "DIFFUSEUR",
+    "title": "Mon profil diffuseur",
+    "lines": [
+      "Ali Dramé",
+      "Diffuseur • Mali • Identité en vérification",
+      "Mes informations personnelles",
+      "Mes réseaux sociaux",
+      "Changer de profil",
+      "Passer à l’espace annonceur",
+      "Moyens de retrait",
+      "Langue et sécurité",
+      "Centre d’aide"
+    ]
+  },
+  {
+    "slug": "notifications",
+    "group": "DIFFUSEUR",
+    "title": "Notifications",
+    "lines": [
+      "Nouvelle campagne disponible",
+      "À découvrir",
+      "Clics en cours de validation",
+      "Contrôle antifraude",
+      "Profil à compléter",
+      "Ajoutez les informations manquantes",
+      "Retrait confirmé",
+      "Consulter la référence"
+    ]
+  },
+  {
+    "slug": "accueil-annonceur",
+    "group": "ANNONCEUR",
+    "title": "Accueil annonceur",
+    "lines": [
+      "Bonjour, Boutique Diarra",
+      "Espace Entreprise",
+      "Campagnes actives",
+      "3",
+      "Contacts qualifiés",
+      "320",
+      "Budget disponible",
+      "À définir",
+      "Créer une campagne",
+      "Visuel, ciblage et destination",
+      "Statistiques et rapports",
+      "Mon portefeuille",
+      "Nouvelle campagne"
+    ]
+  },
+  {
+    "slug": "creer-une-campagne",
+    "group": "ANNONCEUR",
+    "title": "Créer une campagne",
+    "lines": [
+      "1 Infos",
+      "2 Contenu",
+      "3 Ciblage",
+      "4 Budget",
+      "Nom de la campagne",
+      "Promotion Boutique Diarra",
+      "Type de campagne",
+      "Produit",
+      "Description",
+      "Découvrez nos offres",
+      "Ajouter des images ou une vidéo",
+      "Format vertical conseillé",
+      "Suivant"
+    ]
+  },
+  {
+    "slug": "contenu-publicitaire",
+    "group": "ANNONCEUR",
+    "title": "Contenu publicitaire",
+    "lines": [
+      "Ajouter un visuel",
+      "Image ou vidéo verticale",
+      "Titre de l’offre",
+      "Nouvelle collection",
+      "Description du produit",
+      "Informations claires, sans promesse trompeuse",
+      "Prix du produit",
+      "Facultatif",
+      "Prévisualisation de la page produit Vupay.",
+      "Suivant"
+    ]
+  },
+  {
+    "slug": "destinations-et-liens",
+    "group": "ANNONCEUR",
+    "title": "Destinations et liens",
+    "lines": [
+      "Numéro WhatsApp",
+      "Ouvrir le contact du vendeur",
+      "Catalogue WhatsApp Business",
+      "Ouvrir le catalogue officiel",
+      "Envoyer un message",
+      "Ouvrir la conversation WhatsApp",
+      "Acheter sur la boutique",
+      "Lien direct vers la page d’achat",
+      "Lien externe du commerce",
+      "https://boutique.exemple/produit",
+      "Chaque type d’action sera mesuré séparément.",
+      "Suivant"
+    ]
+  },
+  {
+    "slug": "ciblage-et-reseaux",
+    "group": "ANNONCEUR",
+    "title": "Ciblage et réseaux",
+    "lines": [
+      "WhatsApp",
+      "Instagram",
+      "Facebook",
+      "Pays",
+      "Mali",
+      "Ville",
+      "Bamako",
+      "Catégorie de public",
+      "Intérêts et zone de diffusion",
+      "Durée de la campagne",
+      "À sélectionner",
+      "Les canaux disponibles dépendent des fonctions de chaque réseau.",
+      "Suivant"
+    ]
+  },
+  {
+    "slug": "budget-et-financement",
+    "group": "ANNONCEUR",
+    "title": "Budget et financement",
+    "lines": [
+      "Budget total",
+      "À définir",
+      "Plafond des interactions",
+      "À définir",
+      "Coût par clic qualifié",
+      "Non paramétré",
+      "Votre budget",
+      "Prépayez avant activation. Les clics suspects ne sont pas facturés.",
+      "Continuer vers le paiement"
+    ]
+  },
+  {
+    "slug": "apercu-avant-publication",
+    "group": "ANNONCEUR",
+    "title": "Aperçu avant publication",
+    "lines": [
+      "Boutique Diarra — Nouvelle collection",
+      "Photos, prix et description visibles sur une page publique Vupay.",
+      "WhatsApp / Catalogue / Message / Achat",
+      "Quatre destinations traçables",
+      "Zone ciblée",
+      "Mali • Bamako",
+      "Validation de l’équipe Vupay avant diffusion.",
+      "Soumettre la campagne"
+    ]
+  },
+  {
+    "slug": "mes-campagnes-entreprise",
+    "group": "ANNONCEUR",
+    "title": "Mes campagnes entreprise",
+    "lines": [
+      "Toutes",
+      "En cours",
+      "À valider",
+      "Nouvelle collection",
+      "Clics et contacts suivis",
+      "Active",
+      "Promo de fin de semaine",
+      "Modération en cours",
+      "En attente",
+      "Ancienne campagne",
+      "Rapport disponible",
+      "Terminée",
+      "Créer une campagne"
+    ]
+  },
+  {
+    "slug": "statistiques-annonceur",
+    "group": "ANNONCEUR",
+    "title": "Statistiques annonceur",
+    "lines": [
+      "Visites",
+      "1 250",
+      "Contacts validés",
+      "320",
+      "Diffuseurs actifs",
+      "85",
+      "Répartition des actions",
+      "Clic numéro",
+      "80",
+      "Clic catalogue",
+      "95",
+      "Clic message",
+      "105",
+      "Clic acheter",
+      "40",
+      "Un clic n’est pas une vente confirmée."
+    ]
+  },
+  {
+    "slug": "portefeuille-annonceur",
+    "group": "ANNONCEUR",
+    "title": "Portefeuille annonceur",
+    "lines": [
+      "Budget publicitaire",
+      "Solde et opérations — montants non définis",
+      "Recharger avec Mobile Money",
+      "Voir les paiements",
+      "Factures et reçus",
+      "Demander un remboursement",
+      "Selon les conditions de la campagne",
+      "Recharger mon portefeuille"
+    ]
+  },
+  {
+    "slug": "informations-entreprise",
+    "group": "ANNONCEUR",
+    "title": "Informations entreprise",
+    "lines": [
+      "Nom commercial",
+      "Boutique Diarra",
+      "Secteur",
+      "Commerce",
+      "Pays",
+      "Mali",
+      "Identifiant professionnel",
+      "À renseigner",
+      "Contact",
+      "+223 70 00 00 00",
+      "Enregistrer les informations"
+    ]
+  },
+  {
+    "slug": "decouvrez-cette-offre",
+    "group": "VISITEUR",
+    "title": "Découvrez cette offre",
+    "lines": [
+      "Artisanat du Mali",
+      "Sac traditionnel Bogolan • Photos et description du produit",
+      "Prix",
+      "Voir l’offre",
+      "Disponibilité",
+      "À confirmer",
+      "Voir le catalogue WhatsApp",
+      "Contacter le vendeur",
+      "Acheter sur la boutique",
+      "Aucun compte Vupay requis pour consulter la publicité."
+    ]
+  },
+  {
+    "slug": "choisir-une-action",
+    "group": "VISITEUR",
+    "title": "Choisir une action",
+    "lines": [
+      "Boutique Diarra",
+      "Sélectionnez la manière de poursuivre.",
+      "Ouvrir le numéro WhatsApp",
+      "Type : clic numéro",
+      "Ouvrir le catalogue",
+      "Type : clic catalogue",
+      "Envoyer un message",
+      "Type : intention de message",
+      "Acheter maintenant",
+      "Type : clic achat",
+      "Une ouverture de WhatsApp ne prouve pas l’envoi d’un message."
+    ]
+  },
+  {
+    "slug": "redirection-en-cours",
+    "group": "VISITEUR",
+    "title": "Redirection en cours",
+    "lines": [
+      "Contact avec le vendeur",
+      "Vupay enregistre l’action, effectue les contrôles, puis ouvre la destination.",
+      "Si la destination ne s’ouvre pas, essayez à nouveau.",
+      "Ouvrir WhatsApp",
+      "Revenir à l’offre"
+    ]
+  },
+  {
+    "slug": "lien-indisponible",
+    "group": "VISITEUR",
+    "title": "Lien indisponible",
+    "lines": [
+      "Cette campagne est terminée",
+      "Le lien partagé n’est plus rémunéré et l’offre peut ne plus être disponible.",
+      "Retour à l’accueil"
+    ]
+  },
+  {
+    "slug": "tableau-de-bord-admin",
+    "group": "ADMIN",
+    "title": "Tableau de bord admin",
+    "lines": [
+      "Campagnes actives",
+      "24",
+      "Clics à vérifier",
+      "118",
+      "Retraits en attente",
+      "12",
+      "Modération campagnes",
+      "Contrôle antifraude",
+      "Utilisateurs / identité",
+      "Paiements et journaux",
+      "Paramètres de la plateforme"
+    ]
+  },
+  {
+    "slug": "moderation-des-campagnes",
+    "group": "ADMIN",
+    "title": "Modération des campagnes",
+    "lines": [
+      "À examiner",
+      "Approuvées",
+      "Refusées",
+      "Boutique Diarra",
+      "Visuels et description",
+      "Examiner",
+      "Sacs Bogolan",
+      "Destinations et mentions publicitaires",
+      "Examiner",
+      "Contrôles de validation",
+      "Contenu, liens de destination, disponibilité, budget et conformité.",
+      "Ouvrir la campagne"
+    ]
+  },
+  {
+    "slug": "controle-des-clics",
+    "group": "ADMIN",
+    "title": "Contrôle des clics",
+    "lines": [
+      "Total",
+      "2 540",
+      "Validés",
+      "2 210",
+      "Suspects",
+      "330",
+      "Répétitions inhabituelles",
+      "Examiner",
+      "Clics automatisés possibles",
+      "Examiner",
+      "Clics diffuseur sur son lien",
+      "Exclure",
+      "Décision traçable, contestations et contrôle humain."
+    ]
+  },
+  {
+    "slug": "historique-des-interactions",
+    "group": "ADMIN",
+    "title": "Historique des interactions",
+    "lines": [
+      "Numéro",
+      "Catalogue",
+      "Message",
+      "Acheter",
+      "Contact WhatsApp",
+      "Campagne A • Diffuseur 4821",
+      "Valide",
+      "Catalogue",
+      "Campagne B • Diffuseur 3827",
+      "En attente",
+      "Acheter",
+      "Clic dupliqué",
+      "Refusé",
+      "Les données personnelles sensibles ne sont pas publiées."
+    ]
+  },
+  {
+    "slug": "verifications-kyc",
+    "group": "ADMIN",
+    "title": "Vérifications KYC",
+    "lines": [
+      "Ali Dramé",
+      "Pièce et selfie",
+      "À vérifier",
+      "Diffuseur secondaire",
+      "Document incomplet",
+      "À vérifier",
+      "Compte entreprise",
+      "Identité contrôlée",
+      "Validé",
+      "Afficher uniquement aux rôles autorisés les pièces privées."
+    ]
+  },
+  {
+    "slug": "demandes-de-retrait",
+    "group": "ADMIN",
+    "title": "Demandes de retrait",
+    "lines": [
+      "En attente",
+      "Confirmées",
+      "Échouées",
+      "Demande • Diffuseur",
+      "Opérateur Mobile Money",
+      "Examiner",
+      "Paiement opérateur",
+      "Réconciliation requise",
+      "Échoué",
+      "Pas de double paiement. Référence unique par opération."
+    ]
+  },
+  {
+    "slug": "gestion-des-utilisateurs",
+    "group": "ADMIN",
+    "title": "Gestion des utilisateurs",
+    "lines": [
+      "Rechercher un utilisateur",
+      "Nom, numéro ou identifiant",
+      "Ali Dramé — Diffuseur",
+      "Compte actif",
+      "Boutique Diarra — Annonceur",
+      "Compte actif",
+      "Compte en révision",
+      "Accès restreint",
+      "Afficher les résultats"
+    ]
+  },
+  {
+    "slug": "support-et-litiges",
+    "group": "ADMIN",
+    "title": "Support et litiges",
+    "lines": [
+      "Nouveaux",
+      "En cours",
+      "Résolus",
+      "Contact compté en double",
+      "Réclamation annonceur",
+      "Ouvrir",
+      "Retrait non reçu",
+      "Réclamation diffuseur",
+      "Ouvrir",
+      "Campagne suspendue",
+      "Modération",
+      "Ouvrir"
+    ]
+  },
+  {
+    "slug": "parametres-vupay",
+    "group": "ADMIN",
+    "title": "Paramètres Vupay",
+    "lines": [
+      "Tarification par pays",
+      "À définir",
+      "Règles antifraude",
+      "Opérateurs Mobile Money",
+      "Langues disponibles",
+      "Rôles et permissions",
+      "Journal d’audit",
+      "Toute modification financière requiert autorisation."
+    ]
+  },
+  {
+    "slug": "rapports-et-finances",
+    "group": "ADMIN",
+    "title": "Rapports et finances",
+    "lines": [
+      "Annonceurs",
+      "—",
+      "Gains dus",
+      "—",
+      "Marge brute",
+      "—",
+      "Journal des opérations",
+      "Écritures financières traçables",
+      "Exporter un rapport",
+      "CSV ou PDF à développer",
+      "Solde des prestataires",
+      "Contrôle par pays",
+      "Aucune valeur financière réelle n’est simulée comme acquise."
+    ]
+  }
+]

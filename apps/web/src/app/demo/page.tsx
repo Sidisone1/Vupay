@@ -22,6 +22,7 @@ export default function Demo({ searchParams }: { searchParams: { espace?: string
             </Link>
           ))}
         </nav>
+        <Link href="/demo/pages" className="block rounded-xl border border-vupay-trait bg-white p-3 text-center text-sm font-bold text-vupay-primaire hover:underline">Voir toutes les pages</Link>
         <CampagnesDemo key={String(diffuseur)} diffuseur={diffuseur} />
       </div>
     </ParcoursPublic>

@@ -32,6 +32,8 @@ La branche `codex/vupay-canva-preview` reprend les maquettes Canva pour l’accu
 
 Le bouton « Essayer sans SMS » ouvre `/demo`. Dans un même navigateur, créer une campagne fictive côté annonceur, simuler une action côté diffuseur et revenir voir le résultat côté annonceur. La démo conserve les données dans le stockage local. L’essai des parcours connectés reste à faire avec une configuration d’authentification opérationnelle.
 
+Le catalogue `/demo/pages` reprend les 48 contenus d’écran Canva et donne accès aux interactions déjà disponibles dans la démo. Les écrans de présentation restent des illustrations du parcours, avec des données d’exemple.
+
 ## Infrastructure
 
 | Élément | État |

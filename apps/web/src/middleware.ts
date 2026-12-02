@@ -43,5 +43,5 @@ function redirection(req: NextRequest, cible: string) {
 
 export const config = {
   // Tout sauf les fichiers statiques (icônes, images, manifeste).
-  matcher: ["/((?!_next/static|_next/image|icones/|favicon.png|apple-touch-icon.png|icon-|manifest.webmanifest).*)"],
+  matcher: ["/((?!_next/static|_next/image|icones/|maquettes-vupay/|favicon.png|apple-touch-icon.png|icon-|manifest.webmanifest).*)"],
 };
