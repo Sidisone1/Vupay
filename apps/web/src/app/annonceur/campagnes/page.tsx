@@ -7,7 +7,7 @@ import type { StatutCampagne } from "@/lib/types";
 export const dynamic = "force-dynamic";
 
 export default async function MesCampagnes() {
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();

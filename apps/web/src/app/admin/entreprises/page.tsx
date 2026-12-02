@@ -19,7 +19,8 @@ type Demande = {
   proprietaire: { telephone: string } | null;
 };
 
-export default async function AdminEntreprises({ searchParams }: { searchParams: { fait?: string; erreur?: string } }) {
+export default async function AdminEntreprises(props: { searchParams: Promise<{ fait?: string; erreur?: string }> }) {
+  const searchParams = await props.searchParams;
   const { client } = await exigerAdmin("verifier_entreprises");
   const { data, count } = await client
     .from("advertisers")

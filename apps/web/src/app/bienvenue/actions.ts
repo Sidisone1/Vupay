@@ -16,7 +16,7 @@ export async function creerProfil(form: FormData) {
   const suite = texte(form.get("suite"));
   if (!espace || !(pays in NUMEROTATION)) redirect("/bienvenue?erreur=1");
 
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const { error } = await client.rpc("creer_mon_profil", {
     p_pays: pays,
     p_espace: espace,
@@ -32,7 +32,7 @@ export async function ouvrirEspace(form: FormData) {
   const suite = texte(form.get("suite"));
   if (!espace) redirect("/bienvenue?erreur=1");
 
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();
@@ -42,7 +42,7 @@ export async function ouvrirEspace(form: FormData) {
   await rediriger(client, suite || `/${espace}`);
 }
 
-async function rediriger(client: ReturnType<typeof supabaseServeur>, suite: string) {
+async function rediriger(client: Awaited<ReturnType<typeof supabaseServeur>>, suite: string) {
   const utilisateur = await chargerUtilisateur(client);
   redirect(utilisateur && utilisateur !== "sans_profil" ? accueilUtilisateur(utilisateur, suite) : "/bienvenue");
 }

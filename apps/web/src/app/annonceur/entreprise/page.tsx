@@ -14,7 +14,7 @@ const ETATS: Record<StatutKyc, { titre: string; texte: string; bord: string }> =
 };
 
 export default async function Entreprise() {
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();

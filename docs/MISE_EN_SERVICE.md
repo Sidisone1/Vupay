@@ -31,3 +31,11 @@ Supabase demande une confirmation manuelle pour toute commande d'effacement, mê
    - Variables d'environnement : `NEXT_PUBLIC_SUPABASE_URL` = l'adresse ci-dessus ; `NEXT_PUBLIC_SUPABASE_ANON_KEY` = la clé « publishable » du projet (Supabase → Project Settings → API Keys) ; `NEXT_PUBLIC_APP_URL` = l'adresse du site ; `SUPABASE_SERVICE_ROLE_KEY` = la clé **secret** du projet (Supabase → Project Settings → API Keys) ; `SEL_HACHAGE_IP` = 32 caractères aléatoires ou plus.
 2. **Connexion par SMS avec Orange** : la fonction d'envoi est installée ; il reste à créer le compte Orange Developer et à brancher le crochet dans Supabase. Guide pas à pas : `docs/CONNEXION_SMS.md`.
 3. **Premier super admin** : après votre première connexion, me donner le feu vert ; je l'attribue depuis la base.
+
+## Pilote privé — 2 décembre 2026
+
+- Branche de travail : `codex/vupay-pilote`. Next.js 16 et React 19, paramètres de routes et cookies serveur adaptés. 88 tests applicatifs, compilation et vérification TypeScript réussis. L’audit npm des dépendances de production ne remonte aucune vulnérabilité.
+- Projet Vercel dédié : `vupay-pilote`, avec authentification Vercel. Configurer le dossier `apps/web` et les variables du projet Supabase `vupay-v2`. Le projet `vupay-preview` a servi à des déploiements SS-DROPSHIP.
+- Connexion : évaluer Twilio Verify comme remplaçant d’Orange SMS. Créer le service Verify, le configurer dans Supabase Auth et désactiver le hook Orange s’il est actif. Vérifier la réception des codes sur Orange Mali et Moov Africa Malitel avant de retenir le fournisseur.
+- Recette en attente : première connexion, attribution du rôle super-admin au compte désigné, création et modération d’une campagne, partage du lien et enregistrement d’un clic sur téléphone.
+- Paiements V3 : vérifier les conditions du compte LigdiCash et valider les tarifs, la fenêtre d’attribution et les modalités de retrait avant la recette financière en mode test.

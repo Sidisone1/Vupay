@@ -28,7 +28,10 @@ const RESULTATS: Record<string, [ "ok" | "erreur", string ]> = {
   erreur: ["erreur", "Action impossible (droits insuffisants, ou action sur votre propre compte)."],
 };
 
-export default async function AdminUtilisateurs({ searchParams }: { searchParams: { q?: string; page?: string; resultat?: string } }) {
+export default async function AdminUtilisateurs(
+  props: { searchParams: Promise<{ q?: string; page?: string; resultat?: string }> }
+) {
+  const searchParams = await props.searchParams;
   const { client, utilisateur, moi } = await exigerAdmin(null);
   const peutSuspendre = adminPeut(utilisateur, "suspendre_utilisateurs");
   const peutGererAdmins = adminPeut(utilisateur, "gerer_admins");

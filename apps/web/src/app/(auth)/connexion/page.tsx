@@ -3,7 +3,8 @@ import Link from "next/link";
 import { supabaseConfigure } from "@/lib/supabase/utilisateur";
 import { FormulaireConnexion } from "./FormulaireConnexion";
 
-export default function Connexion({ searchParams }: { searchParams: { suite?: string; espace?: string } }) {
+export default async function Connexion(props: { searchParams: Promise<{ suite?: string; espace?: string }> }) {
+  const searchParams = await props.searchParams;
   const espace = searchParams.espace === "annonceur" ? "annonceur" : searchParams.espace === "diffuseur" ? "diffuseur" : undefined;
   return (
     <main className="mx-auto min-h-screen max-w-lg bg-vupay-fond px-5 py-6 text-vupay-encre">

@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 export default async function CampagnesDisponibles() {
   const aujourdhui = new Date().toISOString().slice(0, 10);
   // La base ne montre aux diffuseurs que les campagnes publiées (RLS).
-  const { data } = await supabaseServeur()
+  const { data } = await (await supabaseServeur())
     .from("campaigns")
     .select("id, titre, prix, chemin_creatif, debut, fin")
     .eq("statut", "active")

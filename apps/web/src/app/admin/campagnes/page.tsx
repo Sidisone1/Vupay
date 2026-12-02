@@ -34,7 +34,8 @@ const MESSAGES: Record<string, string> = {
   relance: "Campagne relancée.",
 };
 
-export default async function AdminCampagnes({ searchParams }: { searchParams: { fait?: string; erreur?: string } }) {
+export default async function AdminCampagnes(props: { searchParams: Promise<{ fait?: string; erreur?: string }> }) {
+  const searchParams = await props.searchParams;
   const { client } = await exigerAdmin("moderer_campagnes");
   const [{ data: attente, count }, { data: publiees }] = await Promise.all([
     client.from("campaigns").select(CHAMPS, { count: "exact" }).eq("statut", "en_moderation").order("cree_le").limit(PAR_PAGE),

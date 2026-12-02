@@ -15,7 +15,8 @@ type Dossier = {
   profil: { telephone: string; pays: Pays; ville: string | null } | null;
 };
 
-export default async function AdminKyc({ searchParams }: { searchParams: { fait?: string; erreur?: string } }) {
+export default async function AdminKyc(props: { searchParams: Promise<{ fait?: string; erreur?: string }> }) {
+  const searchParams = await props.searchParams;
   const { client } = await exigerAdmin("valider_kyc");
   // Les plus anciens d'abord : premier arrivé, premier servi.
   const { data, count } = await client

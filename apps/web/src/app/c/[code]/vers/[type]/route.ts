@@ -12,7 +12,11 @@ import { identiteVisiteur, poserTemoin } from "../../../identite";
  * Le visiteur est redirigé dans tous les cas où la campagne est diffusable ; seule la
  * rémunération future dépend du statut. Aucune adresse n'est lue dans la requête.
  */
-export async function GET(req: NextRequest, { params }: { params: { code: string; type: string } }) {
+export async function GET(
+  req: NextRequest,
+  props: { params: Promise<{ code: string; type: string }> }
+) {
+  const params = await props.params;
   if (!codeLienValide(params.code) || !ACTIONS_CONTACT.includes(params.type as ActionContact)) {
     return new NextResponse("Lien invalide", { status: 404 });
   }
@@ -26,7 +30,7 @@ export async function GET(req: NextRequest, { params }: { params: { code: string
   if (supabaseConfigure()) {
     const {
       data: { user },
-    } = await supabaseServeur().auth.getUser();
+    } = await (await supabaseServeur()).auth.getUser();
     utilisateur = user?.id ?? null;
   }
 

@@ -3,8 +3,9 @@ import { redirect } from "next/navigation";
 import { supabaseServeur } from "@/lib/supabase/server";
 import { creerCampagne } from "../actions";
 
-export default async function NouvelleCampagne({ searchParams }: { searchParams: { erreur?: string } }) {
-  const client = supabaseServeur();
+export default async function NouvelleCampagne(props: { searchParams: Promise<{ erreur?: string }> }) {
+  const searchParams = await props.searchParams;
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();

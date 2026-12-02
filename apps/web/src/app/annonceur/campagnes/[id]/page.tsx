@@ -34,9 +34,13 @@ const MESSAGES: Record<string, [boolean, string]> = {
   statut: [false, "Action impossible : vérifiez que la campagne est complète et que votre entreprise est vérifiée."],
 };
 
-export default async function Campagne({ params, searchParams }: { params: { id: string }; searchParams: { fait?: string; erreur?: string } }) {
+export default async function Campagne(
+  props: { params: Promise<{ id: string }>; searchParams: Promise<{ fait?: string; erreur?: string }> }
+) {
+  const searchParams = await props.searchParams;
+  const params = await props.params;
   if (!/^[0-9a-f-]{36}$/.test(params.id)) notFound();
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();

@@ -17,7 +17,8 @@ type Action = {
   profiles: { telephone: string } | null;
 };
 
-export default async function AdminActions({ searchParams }: { searchParams: { fait?: string; erreur?: string } }) {
+export default async function AdminActions(props: { searchParams: Promise<{ fait?: string; erreur?: string }> }) {
+  const searchParams = await props.searchParams;
   const { client } = await exigerAdmin("moderer_campagnes");
   const { data, count } = await client
     .from("contact_actions")

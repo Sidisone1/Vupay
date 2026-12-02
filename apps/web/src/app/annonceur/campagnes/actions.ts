@@ -11,7 +11,7 @@ const UUID = /^[0-9a-f-]{36}$/;
 export async function creerCampagne(form: FormData) {
   const titre = texte(form.get("titre")).replace(/\s+/g, " ").trim();
   if (titre.length < 3 || titre.length > 80) redirect("/annonceur/campagnes/nouvelle?erreur=titre");
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();
@@ -26,7 +26,7 @@ export async function creerCampagne(form: FormData) {
 async function changerStatut(form: FormData, statut: "en_moderation" | "brouillon") {
   const id = texte(form.get("id"));
   if (!UUID.test(id)) redirect("/annonceur/campagnes");
-  const { data } = await supabaseServeur().from("campaigns").update({ statut }).eq("id", id).select("id");
+  const { data } = await (await supabaseServeur()).from("campaigns").update({ statut }).eq("id", id).select("id");
   revalidatePath(`/annonceur/campagnes/${id}`);
   redirect(`/annonceur/campagnes/${id}?${data?.length ? `fait=${statut}` : "erreur=statut"}`);
 }

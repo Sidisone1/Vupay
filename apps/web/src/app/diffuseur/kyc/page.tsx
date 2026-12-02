@@ -13,7 +13,7 @@ const COULEURS: Record<StatutKyc, string> = {
 };
 
 export default async function Kyc() {
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();

@@ -10,8 +10,9 @@ type Params = { suite?: string; espace?: string; erreur?: string };
 
 const NOMS_ESPACES = { diffuseur: "diffuseur", annonceur: "annonceur (entreprise)" } as const;
 
-export default async function Bienvenue({ searchParams }: { searchParams: Params }) {
-  const client = supabaseServeur();
+export default async function Bienvenue(props: { searchParams: Promise<Params> }) {
+  const searchParams = await props.searchParams;
+  const client = await supabaseServeur();
   const utilisateur = await chargerUtilisateur(client);
   if (utilisateur === null) redirect("/connexion");
   const espace = searchParams.espace === "annonceur" || searchParams.espace === "diffuseur" ? searchParams.espace : null;

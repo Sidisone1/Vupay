@@ -8,7 +8,8 @@ import { identiteVisiteur, poserTemoin } from "../identite";
  * Enregistre la VISITE (jamais rémunérée) puis ouvre la fiche produit, dont les boutons
  * passeront par /c/<code>/vers/<type> pour que l'action soit attribuée à ce diffuseur.
  */
-export async function GET(req: NextRequest, { params }: { params: { code: string } }) {
+export async function GET(req: NextRequest, props: { params: Promise<{ code: string }> }) {
+  const params = await props.params;
   if (!codeLienValide(params.code)) return introuvable();
   const service = supabaseService();
   const identite = await identiteVisiteur(req);

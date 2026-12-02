@@ -12,12 +12,13 @@ const FORME_SLUG = /^[0-9a-f]{12}$/;
 
 const chargerFiche = cache(async (slug: string): Promise<DonneesFiche | null> => {
   if (!FORME_SLUG.test(slug) || !supabaseConfigure()) return null;
-  const { data } = await supabaseServeur().rpc("fiche_publique", { p_slug: slug });
+  const { data } = await (await supabaseServeur()).rpc("fiche_publique", { p_slug: slug });
   if (!data) return null;
   return { ...data, photo: urlPhotoProduit(data.photo) } as DonneesFiche;
 });
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+export async function generateMetadata(props: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const params = await props.params;
   const fiche = await chargerFiche(params.slug);
   if (!fiche) return { title: "Offre introuvable · Vupay", robots: { index: false } };
   const description = fiche.description?.slice(0, 150) ?? `Publicité de ${fiche.annonceur}`;
@@ -30,13 +31,14 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   };
 }
 
-export default async function PageFiche({
-  params,
-  searchParams,
-}: {
-  params: { slug: string };
-  searchParams: { indisponible?: string; via?: string };
-}) {
+export default async function PageFiche(
+  props: {
+    params: Promise<{ slug: string }>;
+    searchParams: Promise<{ indisponible?: string; via?: string }>;
+  }
+) {
+  const searchParams = await props.searchParams;
+  const params = await props.params;
   const fiche = await chargerFiche(params.slug);
   if (!fiche) notFound();
   // Arrivée par le lien d'un diffuseur : les boutons passent par son lien pour attribuer l'action.

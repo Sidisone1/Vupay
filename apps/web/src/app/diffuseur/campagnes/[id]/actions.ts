@@ -12,7 +12,7 @@ export async function obtenirLien(form: FormData) {
   const reseau = String(form.get("reseau") ?? "");
   if (!/^[0-9a-f-]{36}$/.test(campagne)) redirect("/diffuseur/campagnes");
   if (!RESEAUX.includes(reseau)) redirect(`/diffuseur/campagnes/${campagne}?erreur=reseau`);
-  const { error } = await supabaseServeur().rpc("accepter_campagne", { p_campagne: campagne, p_reseau: reseau });
+  const { error } = await (await supabaseServeur()).rpc("accepter_campagne", { p_campagne: campagne, p_reseau: reseau });
   revalidatePath(`/diffuseur/campagnes/${campagne}`);
   redirect(`/diffuseur/campagnes/${campagne}${error ? "?erreur=lien" : ""}`);
 }

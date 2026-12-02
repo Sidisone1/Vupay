@@ -14,9 +14,13 @@ export const dynamic = "force-dynamic";
 const RESEAUX = { whatsapp: "Statut WhatsApp", instagram: "Story Instagram", facebook: "Story Facebook" } as const;
 type Reseau = keyof typeof RESEAUX;
 
-export default async function DetailCampagne({ params, searchParams }: { params: { id: string }; searchParams: { erreur?: string } }) {
+export default async function DetailCampagne(
+  props: { params: Promise<{ id: string }>; searchParams: Promise<{ erreur?: string }> }
+) {
+  const searchParams = await props.searchParams;
+  const params = await props.params;
   if (!/^[0-9a-f-]{36}$/.test(params.id)) notFound();
-  const client = supabaseServeur();
+  const client = await supabaseServeur();
   const {
     data: { user },
   } = await client.auth.getUser();
