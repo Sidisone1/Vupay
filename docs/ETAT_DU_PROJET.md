@@ -68,3 +68,7 @@ Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et d
 | `supabase/functions/` | Fonctions serveur (`envoyer-sms` active ; `retrait`, `verifier-preuve` : V1, non actives) |
 | `docs/` | Cahier des charges, cadrage V2, étapes, mise en service, décisions |
 | `design/` | Charte, icônes Bogolan, maquettes |
+
+### Essai Twilio Verify côté connexion
+
+La branche `codex/twilio-verify` ajoute le choix SMS ou WhatsApp derrière `NEXT_PUBLIC_AUTH_WHATSAPP`. Voir [la configuration de test](CONNEXION_SMS.md#essai-twilio-verify-sur-un-environnement-de-test). Les 88 tests unitaires passent. La vérification avec de vrais codes attend un service Verify et un environnement Supabase de test configurés.

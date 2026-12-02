@@ -5,6 +5,8 @@ import { supabaseNavigateur } from "@/lib/supabase/client";
 import { codeOtpValide, masquerTelephone, normaliserTelephone, NUMEROTATION } from "@/lib/telephone";
 import type { Pays } from "@/lib/types";
 
+const WHATSAPP_ACTIF = process.env.NEXT_PUBLIC_AUTH_WHATSAPP === "true";
+
 const DELAI_RENVOI = 60; // secondes avant de pouvoir redemander un code
 
 export function FormulaireConnexion({ suite, espace }: { suite: string | null; espace?: "diffuseur" | "annonceur" }) {
@@ -12,6 +14,7 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
   const [pays, setPays] = useState<Pays>("ML");
   const [saisie, setSaisie] = useState("");
   const [telephone, setTelephone] = useState("");
+  const [canal, setCanal] = useState<"sms" | "whatsapp">("sms");
   const [code, setCode] = useState("");
   const [erreur, setErreur] = useState<string | null>(null);
   const [envoi, setEnvoi] = useState(false);
@@ -32,7 +35,7 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
     }
     setErreur(null);
     setEnvoi(true);
-    const { error } = await supabaseNavigateur().auth.signInWithOtp({ phone: numero.e164, options: { channel: "sms" } });
+    const { error } = await supabaseNavigateur().auth.signInWithOtp({ phone: numero.e164, options: { channel: canal } });
     setEnvoi(false);
     if (error) {
       setErreur("Le code n'a pas pu être envoyé. Vérifiez le numéro ou réessayez dans une minute.");
@@ -72,7 +75,7 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
     return (
       <form onSubmit={verifierCode} className="mt-6">
         <p className="text-sm">
-          Code envoyé par SMS au <strong>{masquerTelephone(telephone)}</strong>.
+          Code demandé par {canal === "whatsapp" ? "WhatsApp" : "SMS"} pour le <strong>{masquerTelephone(telephone)}</strong>.
         </p>
         <label className="mt-4 block text-sm font-bold" htmlFor="code">
           Code à 6 chiffres
@@ -93,7 +96,7 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
         </button>
         <div className="mt-4 flex justify-between text-sm">
           <button type="button" className="font-bold text-vupay-primaire" onClick={() => setEtape("numero")}>
-            Changer de numéro
+            {WHATSAPP_ACTIF ? "Changer de numéro ou de canal" : "Changer de numéro"}
           </button>
           <button type="button" className="font-bold text-vupay-primaire disabled:text-vupay-doux" disabled={attente > 0 || envoi} onClick={() => demanderCode()}>
             {attente > 0 ? `Renvoyer (${attente} s)` : "Renvoyer le code"}
@@ -128,6 +131,17 @@ export function FormulaireConnexion({ suite, espace }: { suite: string | null; e
         value={saisie}
         onChange={(e) => setSaisie(e.target.value)}
       />
+      {WHATSAPP_ACTIF && (
+        <>
+          <label className="mt-4 block text-sm font-bold" htmlFor="canal">
+            Recevoir le code par
+          </label>
+          <select id="canal" className={champ} value={canal} disabled={envoi} onChange={(e) => setCanal(e.target.value === "whatsapp" ? "whatsapp" : "sms")}>
+            <option value="sms">SMS</option>
+            <option value="whatsapp">WhatsApp</option>
+          </select>
+        </>
+      )}
       {erreur && <p role="alert" className="mt-3 text-sm font-bold text-vupay-erreur">{erreur}</p>}
       <button type="submit" disabled={envoi} className={bouton}>
         {envoi ? "Envoi…" : "Recevoir mon code"}

@@ -81,3 +81,14 @@ Ouvrez la page de connexion du site, entrez votre numéro malien, choisissez **P
 ## Pour les essais avant d'avoir le compte Orange
 
 Dans **Authentication → Sign In / Providers → Phone**, la rubrique **Test Phone Numbers and OTPs** permet de déclarer des numéros fictifs avec un code fixe, par exemple `22370000001=123456`. Ces numéros se connectent sans envoi de SMS.
+
+## Essai Twilio Verify sur un environnement de test
+
+Pour tester SMS et WhatsApp avec le même parcours, créer un service Twilio Verify dédié à Vupay avec des codes à six chiffres. Configurer l’expéditeur WhatsApp Business et vérifier l’approbation du modèle d’authentification dans Twilio.
+
+Dans le projet Supabase de test, sélectionner Twilio Verify comme fournisseur Phone et renseigner les identifiants dans le tableau de bord. Désactiver le hook Send SMS Orange dans cet environnement pour utiliser le fournisseur natif. Régler les limites d’envoi et autoriser les pays de test dans Verify. Pour afficher le choix WhatsApp, définir `NEXT_PUBLIC_AUTH_WHATSAPP=true` avant de construire le site de test.
+
+Tester une première inscription et une reconnexion par SMS, puis par WhatsApp, sur des numéros autorisés. Vérifier qu’un mauvais code est rejeté et qu’un bon code ouvre le parcours attendu. Le parcours actuel utilise le code comme mode de connexion. L’e-mail, l’appel et le deuxième facteur nécessitent des parcours distincts.
+
+- [Fournisseur Phone de Supabase](https://supabase.com/docs/guides/auth/phone-login)
+- [Expéditeur WhatsApp pour Verify](https://www.twilio.com/docs/verify/whatsapp/byo)
