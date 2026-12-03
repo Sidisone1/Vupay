@@ -32,3 +32,4 @@ Les statuts autorisés sont : confirmé, à vérifier, en cours, bloqué, brouil
 
 ## Journal
 - 2026-11-28 — Création du point de reprise Vibe coding; état initial à confirmer par lecture ciblée des documents du projet.
+- 2026-12-03 — Branche codex/connexion-mobile. Les entrées entreprise et diffuseur ouvrent chacune leur écran de connexion. Sans configuration SMS, le parcours affiche un message lisible et permet de revenir à l’accueil. Vérification locale : 88 tests et vérification TypeScript. L’essai de réception d’un SMS réel et la décision sur le geste rémunéré restent à faire. Reprendre ensuite la règle du clic validé dans la V3.

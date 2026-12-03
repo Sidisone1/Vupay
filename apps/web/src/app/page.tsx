@@ -30,7 +30,7 @@ export default function Accueil() {
           <Image src="/icones/vupay/annonceur.png" width={44} height={44} alt="" className="h-11 w-11 object-contain" />
           <span>Je suis une entreprise</span>
         </Link>
-        <Link href="/connexion" className="flex min-h-14 items-center gap-3 rounded-2xl bg-vupay-ocre px-4 py-3 font-bold text-vupay-encre">
+        <Link href="/connexion?espace=diffuseur" className="flex min-h-14 items-center gap-3 rounded-2xl bg-vupay-ocre px-4 py-3 font-bold text-vupay-encre">
           <Image src="/icones/principale/compte.png" width={44} height={44} alt="" className="h-11 w-11 object-contain" />
           <span>Je veux diffuser des publicités</span>
         </Link>
