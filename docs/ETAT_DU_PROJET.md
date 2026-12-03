@@ -68,3 +68,7 @@ Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et d
 | `supabase/functions/` | Fonctions serveur (`envoyer-sms` active ; `retrait`, `verifier-preuve` : V1, non actives) |
 | `docs/` | Cahier des charges, cadrage V2, étapes, mise en service, décisions |
 | `design/` | Charte, icônes Bogolan, maquettes |
+
+### Essai Bird pour le SMS de connexion — 3 décembre 2026
+
+La branche `codex/bird-sms` ajoute Bird comme fournisseur d’envoi au hook Supabase. Les 90 tests Vitest et la vérification TypeScript passent. L’essai réel attend l’activation du canal SMS Bird et la configuration des secrets dans un projet de test. Voir [Essai Bird](CONNEXION_SMS.md#essai-bird-sur-un-environnement-de-test).

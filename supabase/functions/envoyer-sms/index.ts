@@ -8,6 +8,7 @@
 //   ORANGE_CLIENT_SECRET      Orange Developer → My apps
 //   ORANGE_NOM_EXPEDITEUR     facultatif : nom approuvé par Orange (ex. « VUPAY »)
 import { Webhook } from "https://esm.sh/standardwebhooks@1.0.0";
+import { requeteBird } from "./bird.ts";
 import { requeteEnvoi, URL_JETON } from "./regles.ts";
 
 let jeton: { valeur: string; expire: number } | null = null;
@@ -33,7 +34,7 @@ async function obtenirJeton(forcer = false): Promise<string> {
   return jeton.valeur;
 }
 
-async function envoyer(telephone: string, code: string): Promise<Response> {
+async function envoyerOrange(telephone: string, code: string): Promise<Response> {
   const { url, corps } = requeteEnvoi(telephone, code, Deno.env.get("ORANGE_NOM_EXPEDITEUR"));
   const appel = (valeur: string) =>
     fetch(url, {
@@ -44,6 +45,21 @@ async function envoyer(telephone: string, code: string): Promise<Response> {
   let reponse = await appel(await obtenirJeton());
   if (reponse.status === 401) reponse = await appel(await obtenirJeton(true)); // jeton expiré
   return reponse;
+}
+
+async function envoyerBird(telephone: string, code: string): Promise<Response> {
+  const cle = Deno.env.get("BIRD_ACCESS_KEY");
+  const espace = Deno.env.get("BIRD_WORKSPACE_ID");
+  const canal = Deno.env.get("BIRD_SMS_CHANNEL_ID");
+  if (!cle || !espace || !canal) throw new Error("Configuration Bird manquante");
+  const { url, corps } = requeteBird(telephone, code, espace, canal);
+  return fetch(url, {
+    method: "POST",
+    headers: { Authorization: `AccessKey ${cle}`, "Content-Type": "application/json" },
+    body: JSON.stringify(corps),
+    redirect: "error",
+    signal: AbortSignal.timeout(5000),
+  });
 }
 
 const erreur = (http_code: number, message: string) =>
@@ -70,10 +86,13 @@ Deno.serve(async (req) => {
   }
 
   try {
+    const fournisseur = Deno.env.get("FOURNISSEUR_SMS") ?? "orange";
+    if (fournisseur !== "bird" && fournisseur !== "orange") throw new Error("Fournisseur SMS invalide");
+    const envoyer = fournisseur === "bird" ? envoyerBird : envoyerOrange;
     const reponse = await envoyer(telephone, code);
     if (!reponse.ok) {
       // Sans recopier le numéro ni le code dans les journaux.
-      console.error("Envoi Orange refusé", reponse.status, await reponse.text());
+      console.error("Envoi SMS refusé", fournisseur, reponse.status);
       return erreur(502, "Le SMS n'a pas pu être envoyé. Réessayez dans un instant.");
     }
     return new Response(JSON.stringify({}), { status: 200, headers: { "Content-Type": "application/json" } });

@@ -81,3 +81,13 @@ Ouvrez la page de connexion du site, entrez votre numéro malien, choisissez **P
 ## Pour les essais avant d'avoir le compte Orange
 
 Dans **Authentication → Sign In / Providers → Phone**, la rubrique **Test Phone Numbers and OTPs** permet de déclarer des numéros fictifs avec un code fixe, par exemple `22370000001=123456`. Ces numéros se connectent sans envoi de SMS.
+
+## Essai Bird sur un environnement de test
+
+Le hook signé `envoyer-sms` transmet à Bird le code généré par Supabase Auth. Supabase valide ensuite le code saisi et ouvre la session. Bird sert ici de transport SMS via la Channels API.
+
+1. Dans Bird, activer un canal SMS, relever les identifiants de l’espace et du canal, puis créer une clé autorisée à envoyer sur ce canal.
+2. Déployer `envoyer-sms` dans le projet Supabase de test et configurer le hook HTTPS Send SMS avec son secret de signature. Renseigner `BIRD_WORKSPACE_ID`, `BIRD_SMS_CHANNEL_ID` et `BIRD_ACCESS_KEY` dans les secrets Edge Functions. Pour sélectionner Bird, définir `FOURNISSEUR_SMS=bird`. Sans ce réglage, la fonction utilise Orange.
+3. Depuis la page de connexion de test, demander un code pour un numéro de test au Mali. Vérifier la réception, le refus d’un code incorrect et l’ouverture de la session avec le bon code. En cas de problème d’acheminement, consulter le statut de livraison dans Bird.
+
+Le canal WhatsApp, l’e-mail et l’appel ne font pas partie de ce premier essai.
