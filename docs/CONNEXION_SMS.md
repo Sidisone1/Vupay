@@ -91,3 +91,13 @@ Le hook signé `envoyer-sms` transmet à Bird le code généré par Supabase Aut
 3. Depuis la page de connexion de test, demander un code pour un numéro de test au Mali. Vérifier la réception, le refus d’un code incorrect et l’ouverture de la session avec le bon code. En cas de problème d’acheminement, consulter le statut de livraison dans Bird.
 
 Le canal WhatsApp, l’e-mail et l’appel ne font pas partie de ce premier essai.
+
+## Essai WhatsApp Bird
+
+Le script de test envoie manuellement le modèle de suivi de livraison `bird_delivery_update` via l’API WhatsApp de Bird. Ce modèle doit être disponible pour le compte et le destinataire doit être autorisé à recevoir le message de test. Le succès de l’appel confirme l’acceptation de la demande. La réception se vérifie sur le téléphone ou dans Bird.
+
+Dans `apps/web`, fournir la vraie clé régionale `bk_us1_…` ou `bk_eu1_…` via la variable d’environnement `BIRD_WHATSAPP_API_KEY`, puis exécuter `node scripts/test-bird-whatsapp.mjs +223XXXXXXXX` avec son propre numéro. Garder la clé dans l’environnement local, hors de Git et du chat.
+
+Pour les codes de connexion, utiliser un modèle d’authentification WhatsApp et le parcours de vérification dédié.
+
+[Documentation WhatsApp Bird](https://bird.com/docs/guides/whatsapp/sending-whatsapp)
