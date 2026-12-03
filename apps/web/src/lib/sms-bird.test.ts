@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { requeteBird } from "../../../../supabase/functions/envoyer-sms/bird";
+import { requeteBird } from "../../../../supabase/functions/envoyer-sms/regles";
 
 describe("SMS Bird", () => {
   it("prépare un SMS pour un numéro malien avec ou sans le signe plus", () => {

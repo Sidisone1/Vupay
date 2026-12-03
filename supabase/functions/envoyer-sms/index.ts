@@ -8,8 +8,7 @@
 //   ORANGE_CLIENT_SECRET      Orange Developer → My apps
 //   ORANGE_NOM_EXPEDITEUR     facultatif : nom approuvé par Orange (ex. « VUPAY »)
 import { Webhook } from "https://esm.sh/standardwebhooks@1.0.0";
-import { requeteBird } from "./bird.ts";
-import { requeteEnvoi, URL_JETON } from "./regles.ts";
+import { requeteBird, requeteEnvoi, URL_JETON } from "./regles.ts";
 
 let jeton: { valeur: string; expire: number } | null = null;
 
