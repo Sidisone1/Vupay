@@ -68,3 +68,20 @@ export function requeteBird(telephone: string, code: string, espace: string, can
     },
   };
 }
+
+export function requeteInfobip(telephone: string, code: string, base: string, expediteur: string) {
+  const hote = base.trim().replace(/^https:\/\//i, "").replace(/\/$/, "");
+  if (!/^[a-z0-9-]+\.api\.infobip\.com$/i.test(hote)) throw new Error("URL Infobip invalide");
+  const destinataire = telephone.replace(/^\+/, "");
+  if (!/^[1-9]\d{7,14}$/.test(destinataire)) throw new Error("Numéro invalide");
+  return {
+    url: `https://${hote}/sms/3/messages`,
+    corps: {
+      messages: [{
+        sender: expediteur,
+        destinations: [{ to: destinataire }],
+        content: { text: messageCode(code) },
+      }],
+    },
+  };
+}

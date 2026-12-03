@@ -1,5 +1,5 @@
 // Edge Function (Deno) — « Send SMS Hook » de Supabase Auth : envoie le code de connexion
-// par l'API SMS d'Orange au lieu d'un fournisseur international.
+// via le fournisseur SMS configuré.
 // Supabase appelle cette fonction à chaque demande de code ; la signature est vérifiée.
 //
 // Secrets à définir (Supabase → Edge Functions → Secrets), jamais dans le code :
@@ -8,7 +8,7 @@
 //   ORANGE_CLIENT_SECRET      Orange Developer → My apps
 //   ORANGE_NOM_EXPEDITEUR     facultatif : nom approuvé par Orange (ex. « VUPAY »)
 import { Webhook } from "https://esm.sh/standardwebhooks@1.0.0";
-import { requeteBird, requeteEnvoi, URL_JETON } from "./regles.ts";
+import { requeteBird, requeteEnvoi, requeteInfobip, URL_JETON } from "./regles.ts";
 
 let jeton: { valeur: string; expire: number } | null = null;
 
@@ -61,6 +61,27 @@ async function envoyerBird(telephone: string, code: string): Promise<Response> {
   });
 }
 
+async function envoyerInfobip(telephone: string, code: string): Promise<Response> {
+  const cle = Deno.env.get("INFOBIP_API_KEY");
+  const base = Deno.env.get("INFOBIP_BASE_URL");
+  const expediteur = Deno.env.get("INFOBIP_SMS_SENDER");
+  if (!cle || !base || !expediteur) throw new Error("Configuration Infobip manquante");
+  const { url, corps } = requeteInfobip(telephone, code, base, expediteur);
+  const reponse = await fetch(url, {
+    method: "POST",
+    headers: { Authorization: `App ${cle}`, "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(corps),
+    redirect: "error",
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!reponse.ok) return reponse;
+  const resultat = await reponse.json();
+  if (![1, 3].includes(resultat.messages?.[0]?.status?.groupId)) {
+    throw new Error("SMS Infobip refusé");
+  }
+  return reponse;
+}
+
 const erreur = (http_code: number, message: string) =>
   new Response(JSON.stringify({ error: { http_code, message } }), {
     status: http_code,
@@ -86,8 +107,13 @@ Deno.serve(async (req) => {
 
   try {
     const fournisseur = Deno.env.get("FOURNISSEUR_SMS") ?? "orange";
-    if (fournisseur !== "bird" && fournisseur !== "orange") throw new Error("Fournisseur SMS invalide");
-    const envoyer = fournisseur === "bird" ? envoyerBird : envoyerOrange;
+    const fournisseurs = new Map([
+      ["orange", envoyerOrange],
+      ["bird", envoyerBird],
+      ["infobip", envoyerInfobip],
+    ]);
+    const envoyer = fournisseurs.get(fournisseur);
+    if (!envoyer) throw new Error("Fournisseur SMS invalide");
     const reponse = await envoyer(telephone, code);
     if (!reponse.ok) {
       // Sans recopier le numéro ni le code dans les journaux.

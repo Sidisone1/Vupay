@@ -72,3 +72,7 @@ Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et d
 ### Essai Bird pour le SMS de connexion — 3 décembre 2026
 
 La branche `codex/bird-sms` ajoute Bird comme fournisseur d’envoi au hook Supabase. Les 90 tests Vitest et la vérification TypeScript passent. L’essai réel attend l’activation du canal SMS Bird et la configuration des secrets dans un projet de test. Voir [Essai Bird](CONNEXION_SMS.md#essai-bird-sur-un-environnement-de-test).
+
+### Pilote SMS Infobip — 3 décembre 2026
+
+La branche `codex/infobip-sms` ajoute Infobip au hook SMS. Tests Vitest et vérification TypeScript exécutés. L’envoi réel nécessite un destinataire d’essai vérifié et les secrets du projet Supabase choisi. Voir [Pilote Infobip](CONNEXION_SMS.md#pilote-infobip).

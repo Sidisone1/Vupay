@@ -91,3 +91,12 @@ Le hook signé `envoyer-sms` transmet à Bird le code généré par Supabase Aut
 3. Depuis la page de connexion de test, demander un code pour un numéro de test au Mali. Vérifier la réception, le refus d’un code incorrect et l’ouverture de la session avec le bon code. En cas de problème d’acheminement, consulter le statut de livraison dans Bird.
 
 Le canal WhatsApp, l’e-mail et l’appel ne font pas partie de ce premier essai.
+
+## Pilote Infobip
+
+1. Dans le [guide Infobip](https://portal.infobip.com/onboarding-guide), sélectionner SMS et envoyer un message vers un numéro personnel vérifié avec l’expéditeur de test `InfoSMS`. Confirmer la réception sur le téléphone.
+2. Dans le projet Supabase choisi pour le pilote, ajouter `INFOBIP_API_KEY`, `INFOBIP_BASE_URL` (URL de base affichée dans Infobip) et `INFOBIP_SMS_SENDER=InfoSMS` aux secrets Edge Functions. Utiliser une clé avec accès à l’envoi de SMS.
+3. Déployer le hook signé `envoyer-sms` et configurer `FOURNISSEUR_SMS=infobip` pour activer Infobip. Supabase Auth reste responsable de la création et de la validation des codes.
+4. Demander un code depuis Vupay sur le numéro vérifié. Vérifier la réception, le rejet d’un code incorrect et la connexion avec le bon code.
+
+Pour réutiliser le pilote dans une autre application, reprendre le transport SMS dans le serveur de l’application et créer une clé dédiée. Adapter le texte, le nom d’expéditeur et la validation au parcours d’authentification de cette application.
