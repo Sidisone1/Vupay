@@ -9,7 +9,7 @@ Nov 30, 2026 · @SAM
 
 ## 1. Présentation du projet
 
-Vupay met en relation des annonceurs, qui financent des campagnes, et des diffuseurs, qui publient ces publicités dans leurs contenus éphémères. Les diffuseurs sont payés au clic vérifié et à l'achat, jamais à la vue.
+Vupay met en relation des annonceurs, qui financent des campagnes, et des diffuseurs, qui publient ces publicités dans leurs contenus éphémères. Les diffuseurs peuvent être rémunérés pour une action vérifiée sur la fiche et pour une vente attribuée.
 
 - **Canaux de diffusion** : statut WhatsApp, stories Instagram, Facebook, TikTok, Snapchat et autres réseaux à stories. Les publications permanentes de page ou de profil ne sont pas concernées.
 - **Marché** : plusieurs pays de l'UEMOA, retraits par Mobile Money.
@@ -26,15 +26,15 @@ Vupay met en relation des annonceurs, qui financent des campagnes, et des diffus
 
 ## 3. Modèle de rémunération
 
-Le diffuseur est rémunéré selon le principe du parrainage : chaque visiteur venu par son lien est enregistré à son nom, et chaque achat de ce visiteur lui rapporte une **commission**. Le diffuseur reçoit aussi un petit **paiement par clic validé, au tarif fixé par Vupay. La commission sur chaque vente est fixée par l'annonceur**. Les vues ne sont pas payées : aucune plateforme ne permet de les vérifier sur un statut WhatsApp. Vupay ne prend aucun pourcentage sur les ventes : il gagne uniquement sur les campagnes, par sa marge sur le clic.
+Le diffuseur est rémunéré selon le principe du parrainage : chaque visiteur venu par son lien est enregistré à son nom, et chaque achat de ce visiteur lui rapporte une **commission**. Le diffuseur reçoit aussi un petit **paiement par action vérifiée sur la fiche, au tarif fixé par Vupay. La commission sur chaque vente est fixée par l'annonceur**. Les vues ne sont pas payées : aucune plateforme ne permet de les vérifier sur un statut WhatsApp. Vupay ne prend aucun pourcentage sur les ventes : il gagne uniquement sur les campagnes, par sa marge sur l’action vérifiée.
 
 | Élément | Qui le fixe | Quand il est décompté |
 | --- | --- | --- |
-| Prix par clic | Vupay | À chaque clic validé par les règles de la section 5 |
+| Prix par action | Vupay | À chaque action vérifiée par les règles de la section 5 |
 | Commission par achat | L'annonceur, en montant fixe ou en pourcentage | À chaque achat attribué selon la section 5 |
-| Marge Vupay | Vupay | Incluse dans le prix du clic payé par l'annonceur. Aucun pourcentage sur les ventes |
+| Marge Vupay | Vupay | Incluse dans le prix de l’action payé par l'annonceur. Aucun pourcentage sur les ventes |
 
-Chaque campagne combine les deux : le clic au tarif fixé par Vupay et la commission sur les ventes fixée par l'annonceur. Elle s'arrête automatiquement quand le budget de l'annonceur est épuisé.
+Chaque campagne combine les deux : l’action vérifiée au tarif fixé par Vupay et la commission sur les ventes fixée par l'annonceur. Elle s'arrête automatiquement quand le budget de l'annonceur est épuisé.
 
 ## 4. Produits numériques et affiliation
 
@@ -99,7 +99,7 @@ Les produits numériques sont vendus et payés sur Vupay, et tout utilisateur in
 Vupay fonctionne comme un programme d'affiliation : le clic sur le lien enregistre le visiteur au nom du diffuseur, et si ce visiteur achète, le diffuseur touche une petite commission sur la vente.
 
 1. **Lien de parrainage** : chaque diffuseur reçoit un lien unique par campagne, par exemple `vupay.link/c12-d845` (campagne 12, diffuseur 845), et un code promo à son nom.
-2. **Clic** : le visiteur clique dans le statut ou la story. Le serveur Vupay enregistre l'identifiant du diffuseur, la date et l'heure, l'appareil, l'adresse IP et le pays, puis redirige vers la page produit.
+2. **Clic** : le visiteur clique dans le statut ou la story. Le serveur Vupay enregistre l'identifiant du diffuseur, la date et l'heure, l'appareil, une empreinte de l’adresse IP et le pays, puis redirige vers la page produit.
 3. **Marquage du visiteur** : Vupay dépose sur l'appareil un identifiant de parrainage qui rattache ce visiteur au diffuseur pendant la fenêtre de parrainage.
 4. **Rattachement du filleul** : si le visiteur crée un compte ou paie avec son numéro Mobile Money, il devient le filleul du diffuseur. Ce lien est enregistré côté serveur et ne dépend plus de l'appareil.
 5. **Achat** : si le visiteur achète un article pendant la durée de parrainage de cet article, la vente est attribuée au diffuseur et sa commission passe « en attente ».
@@ -127,15 +127,15 @@ Les produits numériques sont toujours payés sur Vupay via LigdiCash : la vente
 | Bouton « Commander sur WhatsApp » | Message prérempli contenant le code du diffuseur. L'annonceur confirme la vente dans son tableau de bord. | Faible, déclarative | Annonceurs qui vendent par discussion |
 | Site de l'annonceur (API Vupay) | Le lien redirige vers le site de l'annonceur avec l'identifiant du diffuseur (?ref=d845). Le site le conserve et, à chaque commande, envoie à Vupay la référence, l'article et le montant. | Forte, si l'intégration est bien faite | Annonceurs qui ont leur propre boutique en ligne |
 
-**Clic payé (tarif fixé par Vupay)**
+**Action vérifiée (tarif fixé par Vupay)**
 
-Chaque clic validé est payé au diffuseur, en plus de la commission sur les ventes, au tarif fixé par Vupay. Un clic n'est validé que s'il respecte ces règles :
+Une action vérifiée sur la fiche, par exemple toucher le bouton WhatsApp, peut être payée au diffuseur en plus de la commission sur les ventes. Le clic sur le lien partagé sert à l’attribution. Les critères ci-dessous s’appliquent aux actions rémunérables :
 
-- Un seul clic payé par appareil, par campagne et par 24 heures.
-- Clic venant d'un pays hors de la zone ciblée : enregistré, non payé.
-- Robots, navigateurs automatisés et clics en rafale : rejetés.
-- Clic venant de l'appareil du diffuseur : rejeté.
-- Plafond de clics payés par diffuseur et par jour, fixé par Vupay.
+- Une seule action payée par appareil, par campagne et par 24 heures.
+- Action venant d'un pays hors de la zone ciblée : enregistré, non payé.
+- Robots, navigateurs automatisés et actions en rafale : rejetés.
+- Action venant de l'appareil du diffuseur : rejeté.
+- Plafond d’actions payées par diffuseur et par jour, fixé par Vupay.
 
 Vupay sait qu'un appareil a cliqué, pas qui est la personne. L'identité n'est connue que si le visiteur la donne en créant un compte ou en payant.
 
@@ -193,7 +193,7 @@ Le système constate les achats tout seul quand c'est possible. L'annonceur déc
 | Identité et numéro de l'acheteur | Non | Oui, pour livrer | Oui, les siens | Oui |
 | Identité du diffuseur | Oui, la sienne | Pseudo et performances seulement | Non | Oui |
 | Commissions et gains | Les siens, en attente et disponibles | Ce qu'il doit | Non | Tout |
-| Clics rejetés | Motif simple | Motif simple | Non | Détail complet |
+| Actions rejetées | Motif simple | Motif simple | Non | Détail complet |
 | Alertes de fraude | Non | Non | Non | Oui |
 
 - **Le diffuseur ne voit pas qui a acheté** : ses contacts n'ont pas à savoir qu'il voit leurs achats, et cela évite les pressions.
@@ -214,22 +214,22 @@ Chaque fraude connue a sa parade, et aucun gain ne devient retirable avant la fi
 | L'annonceur sous-déclare ses ventes | Paiement intégré par défaut, comparaison des ventes déclarées avec les clics, note de confiance de l'annonceur |
 | Comptes multiples d'un même diffuseur | Un compte par numéro Mobile Money vérifié, contrôle des appareils partagés |
 
-**Période de rétention** : les gains passent de « en attente » à « disponibles » après 5 à 7 jours pour les clics, et après le délai de remboursement de l'annonceur pour les achats. Un administrateur peut geler un gain suspect pendant l'enquête.
+**Période de rétention** : les gains passent de « en attente » à « disponibles » après 5 à 7 jours pour les actions rémunérables, et après le délai de remboursement de l'annonceur pour les achats. Un administrateur peut geler un gain suspect pendant l'enquête.
 
 ## 8. Paiements et portefeuilles
 
 L'annonceur paie avant de diffuser, et le diffuseur retire seulement des gains disponibles : Vupay ne doit jamais payer un diffuseur avec de l'argent pas encore encaissé.
 
 - **Agrégateur** : LigdiCash, pour les recharges, les paiements intégrés et les retraits.
-- **Portefeuille annonceur** : rechargement préalable en Mobile Money. Le budget d'une campagne est réservé au lancement, puis débité à chaque clic ou achat validé.
+- **Portefeuille annonceur** : rechargement préalable en Mobile Money. Le budget d'une campagne est réservé au lancement, puis débité à chaque action ou achat validé.
 - **Portefeuille diffuseur** : deux soldes, « en attente » et « disponible » (section 7).
 - **Retraits** : vers le numéro Mobile Money vérifié du diffuseur, dans les pays UEMOA couverts, avec un montant minimum de retrait.
 - **Historique** : chaque mouvement est tracé et consultable par l'annonceur et le diffuseur concernés.
 
-**Budget clics**
+**Budget des actions vérifiées**
 
-- Prépayé, débité à chaque clic validé.
-- À zéro, la campagne se met en pause : les liens restent actifs, mais les nouveaux clics ne sont plus payés, et les diffuseurs sont prévenus.
+- Prépayé, débité à chaque action vérifiée.
+- À zéro, la campagne se met en pause : les liens restent actifs, mais les nouvelles actions ne sont plus payées, et les diffuseurs sont prévenus.
 - Une recharge relance la campagne.
 
 **Réserve des commissions**
@@ -248,11 +248,11 @@ La référence est la maquette Canva « VUPAY — Projet complet UI UX Bogolan �
 
 - Icônes inspirées du bogolan.
 - Couleurs des opérateurs Mobile Money et des statuts : à ne pas modifier.
-- Écrans à ajouter pour ce modèle : liens et codes du diffuseur, tableau des clics validés et rejetés, gains en attente et disponibles, page produit avec paiement intégré, validation des ventes par code côté annonceur, alertes de fraude côté administrateur, catalogue d'affiliation, mise en vente d'un PDF, espace « Mes achats ».
+- Écrans à ajouter pour ce modèle : liens et codes du diffuseur, tableau des actions validées et rejetées, gains en attente et disponibles, page produit avec paiement intégré, validation des ventes par code côté annonceur, alertes de fraude côté administrateur, catalogue d'affiliation, mise en vente d'un PDF, espace « Mes achats ».
 
 ## 10. Points à valider
 
-- [ ] Prix du clic payé par l'annonceur et part reversée au diffuseur (la différence est la marge Vupay).
+- [ ] Prix de l’action payé par l'annonceur et part reversée au diffuseur (la différence est la marge Vupay).
 - [ ] Durée de rétention des gains (5 ou 7 jours) et montant minimum de retrait.
 - [ ] Durées de parrainage minimale et maximale que l'annonceur peut choisir, et durée du rattachement d'un filleul.
 - [ ] Pays UEMOA ouverts au lancement.

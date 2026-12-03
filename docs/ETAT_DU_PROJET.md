@@ -6,7 +6,7 @@ Document de reprise : toute personne ou toute IA qui reprend le projet commence 
 
 Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et des **diffuseurs** (particuliers) qui partagent des publicités dans leurs statuts WhatsApp, Instagram ou Facebook. Le lien du diffuseur ouvre une **fiche produit Vupay** ; seules les **actions qualifiées** sur cette fiche (numéro WhatsApp, catalogue, message, achat) pourront être rémunérées. **Les vues et les simples visites ne sont jamais payées.**
 
-> **Mise à jour du 30/11/2026** : le porteur du projet a validé un modèle d'affiliation (clic validé payé au tarif Vupay, commission sur les ventes fixée par l'annonceur, produits numériques PDF vendus sur Vupay, paiements via LigdiCash). Voir `docs/CAHIER_DES_CHARGES_V3_AFFILIATION.md` et `docs/DECISIONS.md`. Le paiement du clic est à réconcilier avec la règle « seules les actions qualifiées sont payées » avant de reprendre le développement.
+> **Mise à jour du 03/12/2026** : le porteur confirme qu’une action vérifiée sur la fiche est nécessaire à la rémunération, par exemple toucher le bouton WhatsApp. Le clic d’arrivée sert à attribuer une vente. La V3 prévoit aussi une commission fixée par l’annonceur, des produits numériques PDF et les paiements via LigdiCash. Voir [la V3](CAHIER_DES_CHARGES_V3_AFFILIATION.md) et [les décisions](DECISIONS.md).
 
 ## Où en sont les étapes (feuille de route : `docs/ROADMAP_V2.md`, issues GitHub #7 à #15)
 

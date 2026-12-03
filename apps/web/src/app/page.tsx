@@ -34,7 +34,7 @@ export default function Accueil() {
           <Image src="/icones/principale/compte.png" width={44} height={44} alt="" className="h-11 w-11 object-contain" />
           <span>Je veux diffuser des publicités</span>
         </Link>
-        <p className="text-center text-sm text-vupay-doux">Les vues et simples visites ne sont pas rémunérées. Les gains dépendent des interactions qualifiées vérifiées.</p>
+        <p className="text-center text-sm text-vupay-doux">Une action vérifiée sur la fiche, comme toucher le bouton WhatsApp, peut donner droit à une rémunération. Ouvrir le lien sert à suivre la visite.</p>
         <p className="text-center text-xs text-vupay-doux">Vupay est une plateforme publicitaire, pas un service de paiement.</p>
       </section>
     </main>
