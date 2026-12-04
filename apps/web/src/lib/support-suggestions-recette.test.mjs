@@ -1,6 +1,6 @@
 import { expect,it } from "vitest";
 import { synthetiserSupportRecette as synthese } from "./support-suggestions-recette.mjs";
-const gen=async()=>({suggestions:[{theme:"Suivi",synthese:"Simplifier le statut du retrait.",sources:["F-101","S-201","S-201"]}]});
+const gen=async()=>({suggestions:[{theme:"Suivi",synthese:"Simplifier le statut du retrait.",sources:["F-101","T-201","T-201"]}]});
 const base={projet:"vupay",mode:"recette",generer:gen};
 it("crée un brouillon interne et trace les deux origines",async()=>{
  const r=await synthese(base);
