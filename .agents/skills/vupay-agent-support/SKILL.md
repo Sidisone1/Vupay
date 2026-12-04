@@ -5,7 +5,7 @@ description: "Trier les demandes du support et du forum Vupay, grouper les sugge
 
 # vupay-agent-support
 
-Réutiliser les sources autorisées du projet. Distinguer une suggestion d’amélioration d’un incident individuel ; regrouper les doublons et citer les références autorisées, sans données personnelles. Préparer un résumé léger chaque jour et un bilan hebdomadaire plus complet avant la purge du samedi. Toute réponse au client reste en brouillon jusqu’à autorisation humaine.
+Réutiliser les sources autorisées du projet. Distinguer une suggestion d’amélioration d’un incident individuel ; regrouper les doublons et citer les références autorisées, sans données personnelles. Préparer un résumé léger chaque jour, sept jours sur sept et un bilan hebdomadaire plus complet avant la purge du samedi. Toute réponse au client reste en brouillon jusqu’à autorisation humaine.
 
 ## Remettre le travail
 
