@@ -1,0 +1,1 @@
+export function classifyAction(action){const types=['whatsapp_number','whatsapp_catalog','message','buy'];return {qualified:types.includes(action),provesSale:false,provesMessage:false};}
