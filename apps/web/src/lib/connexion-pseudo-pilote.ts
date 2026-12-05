@@ -41,3 +41,29 @@ export async function connecterPilote(
   if (!email || !motDePasse || motDePasse.length > 256) return false;
   try { return (await verifier(email, motDePasse)) === true; } catch { return false; }
 }
+
+/** Configuration commune au formulaire et à son routage, lue uniquement côté serveur. */
+export function reglagesPiloteDepuisEnv(env: NodeJS.ProcessEnv = process.env): Reglages {
+  return {
+    actif: env.VUPAY_PILOT_AUTH_ENABLED,
+    contexte: env.VERCEL_ENV,
+    nodeEnv: env.NODE_ENV,
+    url: env.NEXT_PUBLIC_SUPABASE_URL,
+    sandbox: env.VUPAY_PILOT_SUPABASE_URL,
+    comptesJson: env.VUPAY_PILOT_LOGIN_ALIASES,
+  };
+}
+
+/** Conserve seulement un chemin d’espace. Les droits sont revérifiés par /bienvenue. */
+export function suitePilote(suite: unknown): string | null {
+  return typeof suite === "string" && suite.length <= 256 &&
+    /^\/(annonceur|diffuseur|admin)(\/[a-z0-9_-]+)*\/?$/i.test(suite) ? suite : null;
+}
+
+export function destinationPilote(chemin: string, suite: unknown, erreur = false): string {
+  const params = new URLSearchParams();
+  const valide = suitePilote(suite);
+  if (valide) params.set("suite", valide);
+  if (erreur) params.set("erreur", "1");
+  return params.size ? `${chemin}?${params}` : chemin;
+}

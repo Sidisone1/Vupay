@@ -1,5 +1,6 @@
 import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { destinationPilote, reglagesPiloteDepuisEnv, verifierConfigurationPilote } from "@/lib/connexion-pseudo-pilote";
 import { accesPage, estPublique } from "@/lib/permissions";
 import { chargerUtilisateur, supabaseConfigure } from "@/lib/supabase/utilisateur";
 
@@ -9,8 +10,13 @@ import { chargerUtilisateur, supabaseConfigure } from "@/lib/supabase/utilisateu
  */
 export async function middleware(req: NextRequest) {
   const chemin = req.nextUrl.pathname;
+  const pilote = verifierConfigurationPilote(reglagesPiloteDepuisEnv());
+  if (pilote && (chemin === "/connexion" || chemin === "/connexion/")) {
+    return NextResponse.redirect(new URL(destinationPilote("/connexion/pilote", req.nextUrl.searchParams.get("suite")), req.url), 303);
+  }
   if (!supabaseConfigure()) {
-    return estPublique(chemin) ? NextResponse.next() : redirection(req, `/connexion?suite=${encodeURIComponent(chemin)}`);
+    const connexion = pilote ? destinationPilote("/connexion/pilote", chemin) : `/connexion?suite=${encodeURIComponent(chemin)}`;
+    return estPublique(chemin) ? NextResponse.next() : redirection(req, connexion);
   }
 
   let reponse = NextResponse.next({ request: req });
@@ -30,9 +36,10 @@ export async function middleware(req: NextRequest) {
     await client.auth.getUser();
     return reponse;
   }
-  const decision = accesPage(await chargerUtilisateur(client), chemin);
+  const utilisateur = await chargerUtilisateur(client);
+  const decision = accesPage(utilisateur, chemin);
   if (decision.autorise) return reponse;
-  const sortie = redirection(req, decision.redirection);
+  const sortie = redirection(req, pilote && utilisateur === null ? destinationPilote("/connexion/pilote", chemin) : decision.redirection);
   reponse.cookies.getAll().forEach((c) => sortie.cookies.set(c));
   return sortie;
 }

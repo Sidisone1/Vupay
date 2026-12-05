@@ -1,0 +1,7 @@
+{
+  "name": "vupay-recette-locale",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node lancer-local.mjs" },
+  "devDependencies": { "@electric-sql/pglite": "0.5.16" }
+}

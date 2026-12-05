@@ -2,6 +2,10 @@
 
 Document de reprise : toute personne ou toute IA qui reprend le projet commence ici, puis lit `AGENTS.md`.
 
+## Point de reprise du pilote fermé — 5 décembre 2026
+
+La [recette locale du pilote](RECETTE_PILOTE_LOCALE.md) couvre la campagne jusqu'à l’action qualifiée, sans paiement. La [connexion par pseudo](RECETTE_CONNEXION_PSEUDO.md) reste réservée à une base dédiée et un aperçu privé. Prochaine étape : recette avec de vrais comptes **de test** sur le projet isolé ; ne pas utiliser `vupay-v2`.
+
 ## Le produit en une phrase
 
 Vupay met en relation des **annonceurs** (entreprises d'Afrique de l'Ouest) et des **diffuseurs** (particuliers) qui partagent des publicités dans leurs statuts WhatsApp, Instagram ou Facebook. Le lien du diffuseur ouvre une **fiche produit Vupay** ; seules les **actions qualifiées** sur cette fiche (numéro WhatsApp, catalogue, message, achat) pourront être rémunérées. **Les vues et les simples visites ne sont jamais payées.**

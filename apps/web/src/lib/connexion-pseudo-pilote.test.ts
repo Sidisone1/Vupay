@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import { comptePilote, connecterPilote, normaliserPseudo, verifierConfigurationPilote } from "./connexion-pseudo-pilote";
+import { comptePilote, connecterPilote, destinationPilote, normaliserPseudo, suitePilote, verifierConfigurationPilote } from "./connexion-pseudo-pilote";
 
 const sandbox = "https://vupaytestfictif.supabase.co";
 const base = { actif: "1", contexte: "preview", url: sandbox, sandbox, comptesJson: '{"demo-pilote":"pilot@example.test"}' };
@@ -36,4 +36,19 @@ describe("connexion par pseudo du pilote privé", () => {
     expect(await connecterPilote(base, "demo-pilote", "faux", async () => false)).toBe(false);
     expect(await connecterPilote(base, "demo-pilote", "faux", async () => { throw Error("test"); })).toBe(false);
   });
+});
+
+describe("retour aux espaces du pilote", () => {
+  it("conserve une page d’espace et omet le retour lors d’une entrée directe", () => {
+    expect(destinationPilote("/connexion/pilote", "/annonceur/campagnes/nouvelle")).toBe(
+      "/connexion/pilote?suite=%2Fannonceur%2Fcampagnes%2Fnouvelle"
+    );
+    expect(destinationPilote("/connexion/pilote", null)).toBe("/connexion/pilote");
+    expect(destinationPilote("/connexion/pilote", "/diffuseur/campagnes", true)).toBe(
+      "/connexion/pilote?suite=%2Fdiffuseur%2Fcampagnes&erreur=1"
+    );
+  });
+  it.each(["https://example.test/x", "//example.test", "/admin/../connexion", "/admin?x=y", "/admin/%2f", "/bienvenue"])(
+    "ignore une destination hors des espaces du pilote : %s", (suite) => expect(suitePilote(suite)).toBeNull()
+  );
 });
